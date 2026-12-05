@@ -2,6 +2,6 @@
 
 Shareable HTML walkthrough of Viewer, Creator, and Admin journeys for Milestone One sign-off.
 
-**Live page:** https://ceo-at-brio.github.io/netflix/
+**Live page:** https://ceo-at-brio.github.io/netflix/inditv/
 
-Open `index.html` locally if you prefer offline viewing (images are embedded).
+Open `inditv/index.html` locally if you prefer offline viewing.
