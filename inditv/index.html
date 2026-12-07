@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>indiTV — Milestone One v1.0 | User journeys for Linda</title>
+<title>indiTV — Milestone One v1.1 | User journeys for Linda</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
@@ -922,7 +922,7 @@
 
 <div class="topbar">
   <div class="wrap">
-    <div class="brand">indi<span>TV</span> · Milestone One · v1.0</div>
+    <div class="brand">indi<span>TV</span> · Milestone One · v1.1</div>
     <nav>
       <a href="#glance">Glance</a>
       <a href="#rules">Rules</a>
@@ -945,7 +945,7 @@
     <div class="meta">
       <div><span>Document</span><b>First-release journeys</b></div>
       <div><span>Works on</span><b>Phone &amp; laptop browser</b></div>
-      <div><span>Version</span><b>v1.0 · 5 Dec 2026</b></div>
+      <div><span>Version</span><b>v1.1 · 7 Dec 2026</b></div>
       <div><span>Status</span><b>Ready for your yes</b></div>
     </div>
   </div>
@@ -956,12 +956,12 @@
   <div class="wrap">
     <div class="kicker">At a glance</div>
     <h2>The whole first release in one screen</h2>
-    <p class="story">Think of indiTV as a small cinema on the web. Filmmakers and artists put up one film or concert at a time. People buy a ticket for that show only — there is <strong>no monthly Netflix-style plan</strong>. It runs in Chrome or Safari on a phone or laptop. There is no downloadable phone app and no living-room TV app in this first release.</p>
-    <p class="story">One video file = one show = one ticket. No seasons. No “buy the whole series” packs. Everyone must sign in before they can browse or watch.</p>
+    <p class="story">Think of indiTV as a small cinema on the web. Filmmakers and artists put up one video at a time. People buy a ticket for that show only — there is <strong>no monthly Netflix-style plan</strong>. It runs in Chrome or Safari on a phone or laptop. There is no downloadable phone app and no living-room TV app in this first release.</p>
+    <p class="story">One video file = one show = one ticket. Everyone must sign in before they can browse or watch.</p>
 
     <div class="grid g4" style="margin-top:26px">
       <div class="stat"><b>3</b><span>Places: the public site · Creator tools · your Admin desk</span></div>
-      <div class="stat"><b>4</b><span>Date windows max (early-bird, premiere, replay, always-on)</span></div>
+      <div class="stat"><b>4</b><span>Release windows max (pre-order, premiere, replay, always available)</span></div>
       <div class="stat"><b>2</b><span>Ways to buy: keep forever · rent 48 hours</span></div>
       <div class="stat"><b>1</b><span>Big Featured show on Home (you pick it)</span></div>
     </div>
@@ -973,11 +973,11 @@
       </div>
       <div class="card">
         <h4 style="margin-top:0">Calendar auto-pilot</h4>
-        <p style="margin:0;font-size:13.6px;color:var(--ink-soft)">A creator sets the dates once and hits Publish. After that the website moves the show around by itself — “coming soon” becomes “available,” prices change, and early tickets unlock when the premiere time arrives.</p>
+        <p style="margin:0;font-size:13.6px;color:var(--ink-soft)">A creator sets the dates once and hits Publish. For viewers, the website automatically moves the show from Coming Soon to Available Now, updates prices, and unlocks pre-order tickets when premiere time arrives.</p>
       </div>
       <div class="card">
         <h4 style="margin-top:0">Linda runs money offline</h4>
-        <p style="margin:0;font-size:13.6px;color:var(--ink-soft)">Viewers pay through Stripe into indiTV’s account. You download a spreadsheet of sales and pay creators yourself (bank, Venmo, etc.). Refunds also happen outside the website, in Stripe.</p>
+        <p style="margin:0;font-size:13.6px;color:var(--ink-soft)">Viewers pay through Stripe into indiTV’s account. You download a spreadsheet of sales and pay creators yourself (bank, Venmo, etc.). Refunds happen in Stripe, and the site automatically removes the refunded ticket from the viewer’s Library.</p>
       </div>
     </div>
   </div>
@@ -995,8 +995,8 @@
         <span>If a creator sets “8:00 PM in Los Angeles,” a viewer in New York sees “11:00 PM.” Everyone sees the same premiere in their own clock. Daylight saving is handled for them.</span>
       </div>
       <div class="g">
-        <b>The right doors stay locked</b>
-        <span>Viewers, creators, and admins each see different screens. Someone without Admin access cannot sneak into Admin by typing a URL — the site blocks them.</span>
+        <b>Separate workspaces</b>
+        <span>Viewers, creators, and Admin each see only their own screens.</span>
       </div>
       <div class="g">
         <b>Pay first, then Watch</b>
@@ -1015,17 +1015,17 @@
   <div class="wrap">
     <div class="kicker">Platform map</div>
     <h2>How the three surfaces connect</h2>
-    <p class="story">Three rooms, one product. Creators put shows onto the public website. Your Admin desk watches over both. The same email can watch shows <em>and</em> publish shows. Admin access is something you grant privately — nobody applies for it on a form.</p>
+    <p class="story">Three rooms, one product. Creators put shows onto the public website. Your Admin desk watches over both. The same email can watch shows <em>and</em> publish shows. There is one Admin account (for you) — set up privately, nobody applies for it.</p>
 
     <div class="sysflow">
       <div class="sys-block creator">
         <div class="slabel">Creator tools</div>
         <h3>Publish once → the calendar runs itself</h3>
-        <p class="sdesc">Become a creator in one step · upload a video · set up to 4 date windows · see earnings (look only, no payout button).</p>
+        <p class="sdesc">Become a creator in one step · upload a video · set up to 4 release windows · see earnings (look only, no payout button).</p>
         <div class="sys-pipes warm">
           <span>Channel page</span>
           <span>Upload video</span>
-          <span>Up to 4 price windows</span>
+          <span>Up to 4 release windows</span>
           <span>Publish to the Guide</span>
           <span>You pay them later</span>
         </div>
@@ -1080,7 +1080,6 @@
           <span>Review reports</span>
           <span>Suspend accounts</span>
           <span>Download sales sheet</span>
-          <span>Fix a missing ticket</span>
         </div>
       </div>
     </div>
@@ -1241,7 +1240,7 @@
     <div class="grid g2" style="margin-top:18px">
       <div class="rule">
         <h5>Available Now</h5>
-        <p>This shelf is “you can buy or rent this today.” Half-finished drafts, finished shows, and early-bird-only titles do not appear here. Shows Alex has not bought yet sit first (newest on top). Shows already in their Library sit at the end.</p>
+        <p>This shelf is “you can buy or rent this today.” Finished shows and early-bird-only titles do not appear here. Shows Alex has not bought yet sit first (newest on top). Shows already in their Library sit at the end.</p>
       </div>
       <div class="rule warm">
         <h5>Coming Soon</h5>
@@ -1250,11 +1249,11 @@
     </div>
 
     <h3>2b — Search</h3>
-    <p class="flow-intro">Ordinary search box. <b>No AI voice. No recommendation feed.</b> Just type and find.</p>
+    <p class="flow-intro">Ordinary search box. <b>No AI voice. No recommendation feed.</b> Simple, fast search is more than enough for the MVP and first phase — just type and find.</p>
     <div class="story-box">
       <span class="lbl">The story</span>
       <p>Alex types “moral” into search. After two letters, results appear as they type: first matching <strong>creator pages</strong> (A. Morales Films), then matching <strong>shows</strong>. It looks at title, creator name, and category.</p>
-      <p>Only live shows and open creators appear. Half-finished drafts, hidden shows, and locked creators stay invisible. The clear (×) button sends Alex back to whatever page they were on. If nothing matches, they see a calm “try another word” message — never a blank broken page.</p>
+      <p>Only live shows and open creators appear. Hidden shows and locked creators stay invisible. The clear (×) button sends Alex back to whatever page they were on. If nothing matches, they see a calm “try another word” message — never a blank broken page.</p>
     </div>
 
     <div class="desk">
@@ -1481,7 +1480,7 @@
     <div class="story-box">
       <span class="lbl">The story</span>
       <p>The channel opens with a banner photo, profile picture, short bio, and optional links out to IMDb and a merch store. Under that: a grid of shows that are <strong>live for the public</strong> — with the same Rent / Buy / Owned / Pre-order labels Alex already knows from Home.</p>
-      <p>Half-finished drafts never appear. If you have locked the creator’s account, Alex sees “This channel is currently unavailable.” If they never added IMDb or Merch, those buttons simply do not show.</p>
+      <p>If you have locked the creator’s account, Alex sees “This channel is currently unavailable.” If they never added IMDb or Merch, those buttons simply do not show.</p>
     </div>
     <div class="desk">
       <div class="desk-chrome">
@@ -1534,8 +1533,8 @@
     <p class="flow-intro">indiTV never sees the full card number. <b>Alex pays on Stripe’s own secure page.</b></p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>Alex chooses Rent $5. The site sends them to Stripe — Apple Pay, Google Pay, or a card. They see the show poster, “48-hour rental,” and the price for this try. Cancel takes them back to the show and charges nothing.</p>
-      <p>When payment works: Alex gets a receipt email, the show appears in Library, and they are taken there. If the Wi-Fi drops right after Stripe charged the card, the show usually still appears in Library within about a minute. If it does not, you can add the ticket by hand from Admin and leave a short note. Alex cannot buy the same thing twice by accident.</p>
+      <p>Alex chooses Rent $5 and is sent to Stripe Checkout (card, plus Apple Pay or Google Pay if enabled in Stripe). They see the show poster, “48-hour rental,” and the price. If they cancel or the payment fails, nothing is charged, the show stays locked, and they can try again anytime.</p>
+      <p>When payment succeeds, Stripe emails a receipt, the show appears in Alex’s Library right away, and Alex is taken there. Once they hold an active ticket, they cannot accidentally buy the same show twice.</p>
     </div>
     <div class="desk" style="background:linear-gradient(180deg,#1a1f2e,#0e1118)">
       <div class="desk-chrome">
@@ -1606,10 +1605,10 @@
     <div class="mockcap">Video plays in the phone, tablet, or laptop browser. No casting to a living-room TV in this release. If a 48-hour rental ends while Alex is mid-film, they finish that sitting — next time they tap Watch, it is locked.</div>
 
     <h3>5 — Settings &amp; purchase history</h3>
-    <p class="flow-intro">Alex’s account page — <b>email, saved card, past receipts, and links if they are also a creator or admin.</b></p>
+    <p class="flow-intro">Alex’s account page — <b>email, past receipts, and links if they are also a creator or admin.</b></p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>Settings shows email, whether the account is Active, Change password, and Log out. A card saved with Stripe makes the next checkout faster. Purchase history lists receipts (order number, show, amount) so Alex can find what they paid for.</p>
+      <p>Settings shows email, whether the account is Active, Change password, and Log out. Purchase history lists receipts (order number, show, amount) so Alex can find what they paid for.</p>
       <p>Refunds and deleting the whole account are not buttons on this page in the first release — Alex emails <strong>support@inditv.com</strong>. Creators also see a “Creator tools” link here; you (Admin) also see “Admin desk.”</p>
     </div>
     <div class="desk">
@@ -1628,7 +1627,7 @@
         <div class="desk-main pad">
           <h5>Account &amp; Settings</h5>
           <div class="sub">Refunds &amp; account deletion via support@inditv.com</div>
-          <div class="settings-grid">
+          <div class="settings-grid" style="grid-template-columns:1fr">
             <div class="settings-card">
               <h6>Profile</h6>
               <p>alex@example.com</p>
@@ -1636,14 +1635,6 @@
               <div class="pillrow" style="margin-top:10px">
                 <span class="pill" style="background:#1a1f2a;border-color:#2a3140;color:#c5ccd8">Change password</span>
                 <span class="pill" style="background:#1a1f2a;border-color:#2a3140;color:#c5ccd8">Log out</span>
-              </div>
-            </div>
-            <div class="settings-card">
-              <h6>Payment method</h6>
-              <p>VISA •••• 4242 · exp 12/29</p>
-              <p class="muted">Saved via Stripe for faster checkout</p>
-              <div class="pillrow" style="margin-top:10px">
-                <span class="pill" style="background:#1a1f2a;border-color:#2a3140;color:#c5ccd8">Update payment method</span>
               </div>
             </div>
           </div>
@@ -1705,7 +1696,7 @@
     <p class="flow-intro">One short form. <b>Approved the moment they hit submit.</b></p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>Alex chooses a channel name (A. Morales Films), ticks what they make (Movies), optionally pastes IMDb and merch links, uploads a profile photo, agrees to Creator Terms, and hits Open Creator Portal. Two people cannot pick the same channel name. If you later lock the account, their tools close and their shows leave the store — but people who already bought can still watch from Library.</p>
+      <p>Alex chooses a channel name (A. Morales Films), ticks what they make (Movies), optionally pastes IMDb and merch links, uploads a profile photo, agrees to Creator Terms, and hits Open Creator Portal. Two people cannot pick the same channel name.</p>
       <p>To see how the channel looks to the world, Alex just opens the normal public website. There is no special “preview” button in this first release.</p>
     </div>
     <div class="desk light">
@@ -1739,13 +1730,13 @@
         </div>
       </div>
     </div>
-    <div class="mockcap">Two creators cannot pick the same channel name. If you suspend someone: their portal locks and their shows disappear from the store — but people who already bought can still watch from Library. To see their public page, creators just open the normal website — there is no special “preview” mode.</div>
+    <div class="mockcap">Two creators cannot pick the same channel name. To see their public page, creators just open the normal website — there is no special “preview” mode.</div>
 
     <h3 style="margin-top:28px">1b — Channel profile</h3>
     <p class="flow-intro">After setup, Alex can update how the public channel looks — <b>name, bio, photos, and outbound links.</b></p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>From the Creator Portal, Alex opens <strong>Channel profile</strong> to change the channel name, short bio, profile picture, banner photo, and the IMDb and merch links. Saving updates the public channel page and every show page right away. A link left blank simply hides its button.</p>
+      <p>From the Creator Portal, Alex opens <strong>Channel profile</strong> to update their short bio, profile picture, banner photo, and IMDb / merch links. The channel name is set once at sign-up and cannot be edited later. Saving updates the public channel page and every show page right away; a link left blank simply hides its button.</p>
     </div>
     <div class="desk light">
       <div class="desk-chrome">
@@ -1794,12 +1785,12 @@
     <div class="mockcap">Blank IMDb or Merch fields hide those buttons on the public page. Changes show up on the channel and on every show page that lists this creator.</div>
 
     <h3>2 — Upload &amp; set the dates</h3>
-    <p class="flow-intro">Publish once. <b>After that, the calendar moves prices and shelves by itself.</b> At most four date windows — never more.</p>
+    <p class="flow-intro">Publish once. <b>After that, the calendar moves prices and shelves by itself.</b> At most four release windows — Pre-order, Premiere, Replay, and Always available — never more.</p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>Alex uploads the movie file (common phone/laptop formats, up to 8 GB), adds a poster, optional captions, and fills title / category / age rating. No trailer upload and no live streaming in this release — finished videos only.</p>
-      <p>Then the dates — four clear cards in time order. <strong>Premiere night is required</strong>. Early-bird, Replay, and “always available later” are optional. There is deliberately <strong>no “+ Add another window”</strong> button — four is the maximum, and none of them are smashed into one line.</p>
-      <p>Alex hits Publish. The show appears under Coming Soon and on the Schedule right away. When premiere time arrives, prices flip and early tickets unlock for Watch — nobody has to babysit the calendar.</p>
+      <p>Alex uploads one finished video file (MP4 or MOV in H.264, up to 8 GB, either 16:9 widescreen or 9:16 vertical — the platform handles playback qualities automatically). They also upload one thumbnail/poster image (JPG or PNG, up to 5 MB; recommended 1920×1080 for widescreen or 1080×1920 for vertical, auto-fitted across cards and banners), optional captions, and fill title / category / age rating. No trailer upload and no live streaming in this release.</p>
+      <p>Then the release windows. Premiere night is required (when it goes live, plus Buy and/or 48-hour Rent prices). Pre-order (early-bird) is optional and runs from Publish until premiere time. Replay (one encore window, Buy only) and “Always available later” are optional and tucked away unless opened. There is deliberately no “+ Add another window” button — four windows is the maximum.</p>
+      <p>Alex hits Publish. Once the video finishes processing, it goes live automatically — appearing under Coming Soon and on the Schedule right away. When premiere time arrives, prices flip and early tickets unlock for Watch — nobody has to babysit the calendar.</p>
     </div>
     <div class="desk light">
       <div class="desk-chrome">
@@ -1818,7 +1809,7 @@
           </div>
           <div class="side-main">
             <h5>Upload &amp; Schedule</h5>
-            <p class="up-hint">One video file becomes one show. You can set up to <b>four date windows</b> (premiere is required; the others are optional). There is no “add more windows” button.</p>
+            <p class="up-hint">One video file becomes one show. You can set up to <b>four release windows</b> (premiere is required; the others are optional). There is no “add more windows” button.</p>
 
             <div class="up-file">
               <div class="bg-midnight-ring thumb"></div>
@@ -1831,11 +1822,7 @@
                   <span class="up-chip muted">Poster added</span>
                 </div>
                 <ul class="up-limits">
-                  <li>Common video file (phone / laptop)</li>
-                  <li>Max 8 GB</li>
-                  <li>Captions optional</li>
-                  <li>No trailer upload</li>
-                  <li>Finished videos only — no live stream</li>
+                  <li>1 video: MP4/MOV (H.264, 16:9 or 9:16, max 8 GB) · 1 thumbnail/poster: JPG/PNG (max 5 MB) · captions optional · finished videos only</li>
                 </ul>
               </div>
             </div>
@@ -1895,7 +1882,6 @@
             </div>
 
             <div class="pillrow">
-              <span class="pill">Save draft</span>
               <span class="pill" style="background:var(--accent);color:#fff;border-color:var(--accent)">» Publish to the TV Guide</span>
             </div>
           </div>
@@ -1910,7 +1896,7 @@
           <tr><th>#</th><th>Window</th><th>Must use?</th><th>What viewers see</th><th>What they get</th></tr>
         </thead>
         <tbody>
-          <tr><td class="num">1</td><td><b>Early-bird (Pre-order)</b></td><td>Optional</td><td>“Pre-order for $X”</td><td>Own forever — but Watch stays locked until premiere night</td></tr>
+          <tr><td class="num">1</td><td><b>Early-bird (Pre-order)</b></td><td>Optional (runs from Publish until premiere)</td><td>“Pre-order for $X”</td><td>Own forever — but Watch stays locked until premiere night</td></tr>
           <tr><td class="num">2</td><td><b>Premiere night</b></td><td>Required</td><td>Buy forever and/or Rent 48h</td><td>Own forever, or 48 hours from when they paid</td></tr>
           <tr><td class="num">3</td><td><b>Replay window</b></td><td>Optional (once)</td><td>Buy forever only</td><td>Own forever</td></tr>
           <tr><td class="num">4</td><td><b>Always available later</b></td><td>Optional (once)</td><td>Buy and/or Rent 48h</td><td>Own forever, or 48 hours</td></tr>
@@ -1918,16 +1904,16 @@
       </table>
     </div>
     <div class="callout warn" style="margin-top:14px">
-      <b>Said simply:</b> One uploaded video = one show. No seasons, no episode packs. The four date stages must go in order (the form warns if there is a weird gap). Merch is just a forever link on the channel page — not a timed “merch sale” stage. Prices can be $1–$500 (we suggest at least about $2 so card fees do not eat the sale). Buy = keep forever. Rent = exactly 48 hours from when they paid.
+      <b>Said simply:</b> One uploaded video = one show. The four release windows must go in order (the form warns if there is a weird gap). Merch is just a forever link on the channel page — not a timed “merch sale” stage. Prices can be $1–$500 (we suggest at least about $2 so card fees do not eat the sale). Buy = keep forever. Rent = exactly 48 hours from when they paid.
     </div>
 
     <h3>3 — My Videos · Dashboard · Earnings</h3>
     <p class="flow-intro">Day-to-day care of their shows, plus a calm look at money.</p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p><strong>My Videos</strong> is Alex’s shelf. Live shows can be edited or hidden. Drafts can be finished and published. If a file failed to process, they see a clear “please upload again” note. Shows that already sold cannot be deleted — only hidden — so receipts and Library tickets stay honest.</p>
-      <p>Hiding a show takes it off Home, Schedule, and Search, but buyers can still watch from Library. Delete only works on drafts or failed uploads that never sold. Swapping the actual video file after the first sale means asking you.</p>
-      <p><strong>Dashboard / Earnings</strong> shows total sales, about what the creator should receive (roughly 70% after card fees), views, and how ratings look. These numbers are <em>look-only</em>. There is no “Request payout,” no tax form upload, and no Venmo button inside the product. You pay creators outside the site using the sales spreadsheet from Admin.</p>
+      <p><strong>My Videos</strong> is Alex’s shelf, showing each show’s status, sales, and view count. For live shows, Alex can edit metadata (title, description, poster, captions) or hide the show from the store. If a file failed to process, they see a clear “please upload again” note. Shows that already sold cannot be deleted — only hidden from new visitors — so receipts and Library tickets stay honest.</p>
+      <p>Hiding (unpublishing) a show takes it off Home, Schedule, and Search, but it is never hidden from viewers who already bought it — they can still watch from Library. Delete only works on failed uploads that never sold.</p>
+      <p><strong>Dashboard / Earnings</strong> shows total sales, about what the creator should receive (roughly 70% after card fees), and how ratings look (views appear per video in My Videos). These numbers are look-only. There is no “Request payout,” no tax form upload, and no Venmo button inside the product. You pay creators outside the site using the sales spreadsheet from Admin.</p>
     </div>
 
     <div class="desk light">
@@ -1948,8 +1934,8 @@
           <div class="side-main">
             <div class="toprow" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px">
               <div>
-                <h5 style="margin:0">My Videos &amp; Schedule (4)</h5>
-                <div class="sub" style="margin:0;color:var(--muted)!important;font-size:12px">Draft · Published · Unpublished · Processing failed</div>
+                <h5 style="margin:0">My Videos &amp; Schedule (3)</h5>
+                <div class="sub" style="margin:0;color:var(--muted)!important;font-size:12px">Processing · Published · Unpublished · Processing failed</div>
               </div>
               <span class="pill" style="background:var(--accent);color:#fff;border-color:var(--accent)">+ Upload new video</span>
             </div>
@@ -1957,7 +1943,7 @@
               <div class="bg-midnight-ring thumb"></div>
               <div>
                 <b><span class="st-pill pub">Published</span>Midnight Ring</b>
-                <div class="meta">Movies · 16:9 · Premiere · Rent $5 / Buy $12 · 5 sales · Dec 4, 8:00 PM</div>
+                <div class="meta">Movies · 16:9 · Premiere · Rent $5 / Buy $12 · 5 sales · 4 views · Dec 4, 8:00 PM</div>
               </div>
               <div class="acts"><span>Edit</span><span>Unpublish</span></div>
             </div>
@@ -1965,17 +1951,9 @@
               <div class="bg-concrete-dreams thumb"></div>
               <div>
                 <b><span class="st-pill pub">Published</span>Concrete Dreams</b>
-                <div class="meta">Movies · Replay active · Buy $10 · 0 sales</div>
+                <div class="meta">Movies · Replay active · Buy $10 · 0 sales · 0 views</div>
               </div>
               <div class="acts"><span>Edit</span><span>Unpublish</span></div>
-            </div>
-            <div class="vid-row">
-              <div class="bg-city-lines thumb"></div>
-              <div>
-                <b><span class="st-pill draft">Draft</span>Harbor Run v2</b>
-                <div class="meta">Movies · Sat Dec 6, 8 PM · Not visible to viewers yet</div>
-              </div>
-              <div class="acts"><span>Edit</span><span>Publish</span><span>Del</span></div>
             </div>
             <div class="vid-row">
               <div class="bg-desert-echo thumb" style="filter:grayscale(.4)"></div>
@@ -1983,23 +1961,23 @@
                 <b><span class="st-pill fail">Processing failed</span>Rooftop Cut</b>
                 <div class="meta">Unsupported codec — please upload MP4 or MOV (H.264)</div>
               </div>
-              <div class="acts"><span>Re-upload</span><span>Delete draft</span></div>
+              <div class="acts"><span>Re-upload</span><span>Delete</span></div>
             </div>
           </div>
         </div>
       </div>
     </div>
-    <div class="mockcap">“Unpublish” = hide from the store. People who already bought can still watch. “Delete” only works on drafts or failed uploads that never sold.</div>
+    <div class="mockcap">“Unpublish” = hide from the store. Viewers who already bought can still watch. “Delete” only works on failed uploads that never sold.</div>
 
     <div class="grid g2" style="margin-top:18px">
       <div class="card">
         <h4 style="margin-top:0">After they hit Publish</h4>
         <p class="story" style="font-size:14.5px;margin:0 0 10px">Before premiere night: the show sits under Coming Soon and on the Schedule. If early-bird was turned on, people can pre-order. When premiere time hits: normal Buy / Rent buttons appear, and anyone who pre-ordered can finally Watch. When one window ends, the next one starts — or visitors see “Comes back [date]” if there is a quiet gap. When every window is over: Buy buttons go away; people who already bought still watch from Library.</p>
-        <p style="margin:0;font-size:13px;color:var(--muted)">Labels you may see: Draft (not live) · Published (live) · Unpublished (hidden) · Processing failed · Taken down (by you).</p>
+        <p style="margin:0;font-size:13px;color:var(--muted)">Labels you may see: Processing (encoding) · Published (live) · Unpublished (hidden) · Processing failed · Taken down (by you).</p>
       </div>
       <div class="card">
         <h4 style="margin-top:0">What they can still edit later</h4>
-        <p class="story" style="font-size:14.5px;margin:0">Name, poster, and captions — anytime. Price changes only affect new buyers (people who already paid keep their old deal). They can move the premiere date before it happens (with a warning if people already pre-ordered). We update when Library unlocks, but we do not email every pre-order buyer. Unpublish hides the show from the store. Delete is only for drafts. Swapping the actual video file after the first sale means asking you.</p>
+        <p class="story" style="font-size:14.5px;margin:0">Metadata only — title, description, poster, and captions — anytime. Price changes only affect new buyers (people who already paid keep their old deal). Release dates are locked once published. Unpublish hides the show from the store, never from viewers who already bought it.</p>
       </div>
     </div>
 
@@ -2020,10 +1998,9 @@
           </div>
           <div class="side-main">
             <h5>Dashboard</h5>
-            <div class="mini-stat">
+            <div class="mini-stat" style="grid-template-columns:repeat(3,1fr)">
               <div><b>$140.00</b>Gross sales · 5 orders</div>
               <div><b>$98.00</b>Est. share (70% after card fees)</div>
-              <div><b>496</b>Total views</div>
               <div><b>94%</b>Positive · ^239 / v15</div>
             </div>
             <div class="callout warm" style="padding:10px 12px;font-size:12.5px;margin:0">
@@ -2039,10 +2016,8 @@
     </div>
 
     <h3>4 — Emails a creator receives</h3>
-    <p class="story">Only five emails in this first release — enough to keep Alex informed, without a big marketing mail system.</p>
+    <p class="story">Only three emails in this first release — enough to keep Alex informed, without a big marketing mail system. (Video processing status is shown directly on screen.)</p>
     <div class="pillrow" style="margin-top:10px">
-      <span class="pill">Video ready to publish</span>
-      <span class="pill">Processing failed</span>
       <span class="pill">Media Access inquiry</span>
       <span class="pill">Account suspended</span>
       <span class="pill">Show taken down</span>
@@ -2072,7 +2047,8 @@
             <div class="who">Viralocity Ops · 2FA on</div>
             <a class="on" href="#admin">Overview</a>
             <a href="#admin">Accounts</a>
-            <a href="#admin">Shows (1)</a>
+            <a href="#admin">Shows</a>
+            <a href="#admin">Reports (1)</a>
             <a href="#admin">Transactions</a>
             <a href="#admin">Viewer lookup</a>
             <a href="#admin">Legal text</a>
@@ -2090,10 +2066,24 @@
               <span class="pill">Flagged: 1 to review ›</span>
               <span class="pill">Transactions · spreadsheet ›</span>
             </div>
-            <div class="callout warn" style="margin-top:12px;padding:10px 12px;font-size:12.5px">
-              Attention: “60-Sec Secrets” has 3 reports (wrong rating ×2, broken video ×1). Stays live until you act.
-            </div>
           </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:18px">
+      <h4 style="margin-top:0">Reports (dedicated section)</h4>
+      <p class="story" style="font-size:14.5px;margin:0 0 12px">Flagged shows appear in their own Reports tab — no popups or alert banners on Overview. A reported show stays live until you act.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff">
+        <div>
+          <b>3 reports · 60-Sec Secrets — VertiDrama</b>
+          <div style="font-size:13px;color:var(--ink-soft);margin-top:4px">wrong rating ×2, broken video ×1 · Currently live</div>
+        </div>
+        <div class="pillrow" style="margin:0">
+          <span class="pill">Clear</span>
+          <span class="pill">Fix rating</span>
+          <span class="pill">Unpublish</span>
+          <span class="pill">Takedown</span>
         </div>
       </div>
     </div>
@@ -2103,7 +2093,7 @@
     <div class="story-box">
       <span class="lbl">The story</span>
       <p>Every successful viewer payment lands in indiTV’s Stripe account and shows up here as a row: order number, buyer email, show, creator, Buy or Rent, total paid, and a rough split (about 70% creator / 30% indiTV after card fees).</p>
-      <p>You filter by creator or date, hit <strong>Export CSV</strong> (download spreadsheet), open it in Excel or Sheets, and pay creators however you usually pay people (bank, Venmo, check). There is no Refund button inside Admin — refunds happen in the Stripe dashboard; you may lock a viewer afterward if needed. Creators only see a look-only earnings summary in their tools.</p>
+      <p>You filter by creator or date, hit <strong>Export CSV</strong> (download spreadsheet), open it in Excel or Sheets, and pay creators however you usually pay people (bank, Venmo, check). There is no Refund button inside Admin — you refund in the Stripe dashboard. When Stripe confirms a refund, indiTV automatically removes that show from the viewer’s Library (and they can buy again later if they want). Chargebacks are handled in Stripe too, and you may suspend that viewer. Creators only see a look-only earnings summary in their tools.</p>
     </div>
 
     <div class="desk light">
@@ -2117,7 +2107,8 @@
             <div class="who">Viralocity Ops · 2FA on</div>
             <a href="#admin">Overview</a>
             <a href="#admin">Accounts</a>
-            <a href="#admin">Shows (1)</a>
+            <a href="#admin">Shows</a>
+            <a href="#admin">Reports (1)</a>
             <a class="on" href="#admin">Transactions</a>
             <a href="#admin">Viewer lookup</a>
             <a href="#admin">Legal text</a>
@@ -2189,12 +2180,12 @@
 
     <div class="grid g3" style="margin-top:18px">
       <div class="card">
-        <h4 style="margin-top:0">Shows · Featured · reports</h4>
-        <p class="story" style="font-size:14.5px;margin:0">Only one Featured show at a time — pick a new one and the Home banner updates right away. <strong>Unpublish</strong> = hide from the store, but buyers can still watch. <strong>Takedown</strong> = stronger: hide and stop playback for everyone (refunds you handle in Stripe). When people report a show, you can clear the report, fix the age rating, unpublish, or take it down.</p>
+        <h4 style="margin-top:0">Shows · Featured · Reports</h4>
+        <p class="story" style="font-size:14.5px;margin:0">Only one Featured show at a time — pick a new one and the Home banner updates right away. Unpublish = hide from the store, never from viewers who already bought. Takedown = stronger: hide and stop playback for everyone (refunds handled in Stripe). Flagged shows sit in the dedicated Reports tab where you can clear the report, fix the age rating, unpublish, or take the show down.</p>
       </div>
       <div class="card">
-        <h4 style="margin-top:0">Accounts · looking someone up</h4>
-        <p class="story" style="font-size:14.5px;margin:0">There is no “waiting for approval” list — creators are approved instantly. You can suspend or reactivate anyone. Viewer Lookup shows when they accepted Terms, what tickets they hold, and password-reset tools. If Stripe took their money but the ticket never showed up, you <strong>grant access and leave a short note</strong>. Watch still double-checks every time.</p>
+        <h4 style="margin-top:0">Accounts · Viewer lookup</h4>
+        <p class="story" style="font-size:14.5px;margin:0">There is no “waiting for approval” list — creators are approved instantly. You can suspend or reactivate any account (suspending a creator locks their portal and stops their shows). Viewer Lookup lets you search any viewer by email to see when they accepted Terms, what tickets they hold (active or expired), and send a password reset.</p>
       </div>
       <div class="card">
         <h4 style="margin-top:0">Legal text</h4>
@@ -2242,7 +2233,7 @@
 
 <footer>
   <div class="wrap">
-    <b>indiTV · Milestone One · v1.0</b> — First-release journeys for Linda / Viralocity.<br>
+    <b>indiTV · Milestone One · v1.1</b> — First-release journeys for Linda / Viralocity.<br>
     Phone &amp; laptop web · pay with Stripe · calendar runs itself · you pay creators outside the site.<br>
     Self-contained HTML (images embedded) — share as one file. This is a product walkthrough — not a legal opinion.
   </div>
