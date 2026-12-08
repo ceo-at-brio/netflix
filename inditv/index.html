@@ -761,8 +761,8 @@
   }
   .rate-btn.warn{border-color:#5a3030;color:#f0a0a0}
 
-  .safety-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
-  @media(max-width:560px){.safety-grid{grid-template-columns:1fr}}
+  .safety-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+  @media(max-width:860px){.safety-grid{grid-template-columns:1fr}}
   .safety{
     background:#12161f;border:1px solid #232a38;border-radius:10px;padding:10px 12px;font-size:12px;
   }
@@ -1790,7 +1790,6 @@
           <div class="safety"><b>First visit</b><span>Alex has not paid yet. They see Buy forever and/or Rent for 48 hours — whichever the creator turned on. On a “replay” window they only see Buy forever.</span></div>
           <div class="safety"><b>Already bought forever</b><span>Buy and Rent buttons disappear. Alex sees “In your Library.” Even if the creator later hides the show from the store, Alex can still watch from Library.</span></div>
           <div class="safety"><b>Rented</b><span>While the 48 hours are running: countdown + Watch (Rent button hidden; they can still upgrade to buy forever). After time runs out: Buy / Rent buttons come back.</span></div>
-          <div class="safety"><b>Other moments</b><span>Pre-order: pay now, watch later when it premieres. Quiet gap between dates: “Comes back [date].” Fully finished: “No longer available” (owners keep Library). You take it down: nobody can watch — even buyers.</span></div>
         </div>
       </div>
       <div>
