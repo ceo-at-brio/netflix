@@ -1504,7 +1504,7 @@
     <div class="story-box">
       <span class="lbl">The story</span>
       <p>After login, Alex lands on Home. First thing: a big Featured banner (you pick one live show — tonight it is <em>Midnight Ring</em>). Under that, simple category chips — All, Movies, Music, Sports, Specials — so Alex can narrow the shelf.</p>
-      <p>Then <strong>Available Now</strong>: shows you can buy or rent today. Shows Alex has not bought yet sit first; ones already in their Library sit at the end. Below that, <strong>Coming Soon</strong> — up to four upcoming premieres, soonest first. If nothing is coming, that whole strip quietly disappears.</p>
+      <p>Then <strong>Available Now</strong>: shows you can buy or rent today (live premiere or replay windows). Shows Alex has not bought yet sit first; ones already in their Library sit at the end. Just under that shelf: a clear link — <strong>Missed it? Always available →</strong> — that opens the evergreen catalog (Buy forever / Rent after the timed nights). Below that, <strong>Coming Soon</strong> — up to four upcoming premieres, soonest first. If nothing is coming, that whole strip quietly disappears.</p>
       <p>At the very bottom is a thin strip for movie studios who want to email a creator. Ordinary viewers can ignore it — we cover that form later.</p>
     </div>
 
@@ -1540,23 +1540,38 @@
               <span>Sports</span>
               <span>Specials</span>
             </div>
-            <div class="rail-lbl"><span>Available Now</span><span style="letter-spacing:0;text-transform:none;font-weight:600">unbought first → owned last</span></div>
+            <div class="rail-lbl"><span>Available Now</span><span style="letter-spacing:0;text-transform:none;font-weight:600">premiere / replay · unbought first</span></div>
             <div class="cards">
               <div class="scard">
                 <div class="bg-midnight-ring art"><span class="runtime">1h 42m</span></div>
-                <div class="body"><b>Midnight Ring</b><div class="meta">A. Morales · Movies</div><span class="badge">Rent $5 · Buy $12</span></div>
+                <div class="body"><b>Midnight Ring</b><div class="meta">A. Morales · Premiere</div><span class="badge">Rent $5 · Buy $12</span></div>
               </div>
               <div class="scard">
                 <div class="bg-acoustic-night art"><span class="runtime">1h 12m</span></div>
-                <div class="body"><b>Acoustic Night</b><div class="meta">D. Brooks · Music</div><span class="badge">Buy $10</span></div>
+                <div class="body"><b>Acoustic Night</b><div class="meta">D. Brooks · Premiere</div><span class="badge">Buy $10</span></div>
               </div>
               <div class="scard">
                 <div class="bg-desert-echo art"><span class="runtime">1h 28m</span></div>
-                <div class="body"><b>Desert Echo</b><div class="meta">M. Chen · Movies</div><span class="badge rent">Rented · 36h</span></div>
+                <div class="body"><b>Desert Echo</b><div class="meta">M. Chen · Replay</div><span class="badge rent">Rented · 36h</span></div>
               </div>
               <div class="scard">
                 <div class="bg-vertical-secrets art vert"><span class="tag9">9:16</span><span class="runtime">24m</span></div>
-                <div class="body"><b>60-Sec Secrets</b><div class="meta">VertiDrama · Specials</div><span class="badge own">Owned</span></div>
+                <div class="body"><b>60-Sec Secrets</b><div class="meta">VertiDrama · Replay</div><span class="badge own">Owned</span></div>
+              </div>
+            </div>
+            <div class="media-strip" style="margin-top:12px;margin-bottom:4px">
+              <span>Missed the premiere or replay? Catch the catalog anytime.</span>
+              <span class="btn">Missed it? Always available →</span>
+            </div>
+            <div class="rail-lbl"><span>Always available</span><span style="letter-spacing:0;text-transform:none;font-weight:600">evergreen Buy / Rent</span></div>
+            <div class="cards" style="grid-template-columns:repeat(2,1fr)">
+              <div class="scard">
+                <div class="bg-concrete-dreams art"><span class="runtime">1h 18m</span></div>
+                <div class="body"><b>Concrete Dreams</b><div class="meta">A. Morales · Always on</div><span class="badge">Rent $5 · Buy $12</span></div>
+              </div>
+              <div class="scard">
+                <div class="bg-morning-sessions art"><span class="runtime">52m</span></div>
+                <div class="body"><b>Morning Sessions</b><div class="meta">J. Lee · Always on</div><span class="badge">Buy $8</span></div>
               </div>
             </div>
             <div class="rail-lbl"><span>Coming Soon</span><a href="#viewer">View Full Schedule ›</a></div>
@@ -1588,16 +1603,20 @@
         </div>
       </div>
     </div>
-    <div class="mockcap">The big banner is your pick (Featured). If that show finishes or you take it down, the banner quietly swaps to the newest show people can still buy. A “9:16” label only means the video is tall/vertical — it is not a separate category.</div>
+    <div class="mockcap">The big banner is your pick (Featured). Available Now = timed premiere/replay. “Missed it? Always available →” opens the evergreen Buy/Rent catalog. A “9:16” label only means the video is tall/vertical — it is not a separate category.</div>
 
-    <div class="grid g2" style="margin-top:18px">
+    <div class="grid g3" style="margin-top:18px">
       <div class="rule">
         <h5>Available Now</h5>
-        <p>This shelf is “you can buy or rent this today.” Finished shows and early-bird-only titles do not appear here. Shows Alex has not bought yet sit first (newest on top). Shows already in their Library sit at the end.</p>
+        <p>Timed windows you can buy or rent today (premiere or replay). Early-bird-only titles do not appear here. Unbought first; already in Library sit at the end.</p>
+      </div>
+      <div class="rule green">
+        <h5>Missed it? Always available</h5>
+        <p>A button under Available Now opens shows that stay on the shelf afterward — Buy forever and/or Rent 48h, with no premiere night on the clock.</p>
       </div>
       <div class="rule warm">
         <h5>Coming Soon</h5>
-        <p>This shelf is “not out yet, but you can look — and maybe pre-order.” Soonest premiere first. We show at most four. When premiere time arrives, that card leaves this shelf and joins Available Now by itself.</p>
+        <p>Not out yet — look and maybe pre-order. Soonest premiere first. At most four. When premiere time arrives, that card joins Available Now by itself.</p>
       </div>
     </div>
 
@@ -1653,11 +1672,11 @@
     <div class="mockcap">If nothing matches, Alex sees a calm message like: “No shows or creators matched ‘xyz’. Try another word.”</div>
 
     <h3>3 — Schedule (the TV Guide)</h3>
-    <p class="flow-intro">A day-by-day list of premieres and replays — <b>like a newspaper TV guide</b>, not a cable channel grid.</p>
+    <p class="flow-intro">A day-by-day list of <b>Pre-sale, Premiere, and Replay</b> — like a newspaper TV guide, not a cable channel grid.</p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>Alex opens Schedule to plan the evening. Today’s date lists shows by local time — <em>Midnight Ring</em> at 8:00 PM, a music night beside it, a pilot at 9:00. A small “• LIVE” mark means that window is happening right now. Shows that already ended today stay on the list (dimmed) until midnight, so Alex can still see what they missed.</p>
-      <p>The Guide only lists premiere nights and replay windows. Shows that are “always available” afterward live on Home under Available Now — not here. Days with nothing on are skipped. Filters (Movies, Music…) and a date picker sit at the top if Alex wants to narrow the list.</p>
+      <p>Alex opens Schedule to plan the evening. Each row shows the window type clearly: <strong>Pre-sale</strong> (pay now, watch at premiere), <strong>Premiere</strong> (live tonight — Buy / Rent), or <strong>Replay</strong> (encore Buy). A small “• LIVE” mark means that window is happening right now. Shows that already ended today stay on the list (dimmed) until midnight, so Alex can still see what they missed.</p>
+      <p>The Guide only lists dated windows — Pre-sale, Premiere, Replay. <strong>Always available</strong> shows are not here; Alex opens them from Home via <em>Missed it? Always available →</em>. Days with nothing on are skipped. Filters (Movies, Music…) and a date picker sit at the top if Alex wants to narrow the list.</p>
     </div>
 
     <div class="desk">
@@ -1675,7 +1694,7 @@
         </div>
         <div class="desk-main pad">
           <h5>Schedule · Master TV Guide</h5>
-          <div class="sub">Day-by-day list · Times shown in your local time</div>
+          <div class="sub">Pre-sale · Premiere · Replay · Times in your local clock</div>
           <div class="app-pills" style="margin-bottom:8px">
             <span class="on">All</span><span>Movies</span><span>Music</span><span>Sports</span><span>Specials</span>
             <span>All upcoming dates ▾</span>
@@ -1684,38 +1703,51 @@
           <div class="sched-row dim">
             <div class="t">2:00 PM</div>
             <div class="bg-morning-sessions thumb"></div>
-            <div><b style="color:#9aa3b5">Morning Sessions</b><div class="who">Music · J. Lee</div></div>
+            <div><b style="color:#9aa3b5">Morning Sessions</b><div class="who">Premiere · Music · J. Lee</div></div>
             <span class="badge" style="background:#1a1f2a;color:#6b7385">Ended</span>
           </div>
           <div class="sched-row">
             <div class="t">8:00 PM<span class="live">• LIVE</span></div>
             <div class="bg-midnight-ring thumb"></div>
-            <div><b>Midnight Ring</b><div class="who">Movies · A. Morales</div></div>
-            <span class="badge pre">Buy $12</span>
+            <div><b>Midnight Ring</b><div class="who">Premiere · Movies · A. Morales</div></div>
+            <span class="badge">Buy $12 · Rent $5</span>
           </div>
           <div class="sched-row">
             <div class="t">8:00 PM<span class="live">• LIVE</span></div>
             <div class="bg-acoustic-night thumb"></div>
-            <div><b>Acoustic Night Live</b><div class="who">Music · D. Brooks</div></div>
+            <div><b>Acoustic Night Live</b><div class="who">Premiere · Music · D. Brooks</div></div>
             <span class="badge own">Owned</span>
           </div>
           <div class="sched-row">
             <div class="t">9:00 PM</div>
             <div class="bg-city-lines thumb"></div>
-            <div><b>City Lines (Pilot)</b><div class="who">Specials · K. Patel</div></div>
+            <div><b>City Lines (Pilot)</b><div class="who">Pre-sale · Specials · K. Patel</div></div>
             <span class="badge pre">Presale $8</span>
           </div>
           <div class="sched-day">Tomorrow · Dec 5</div>
           <div class="sched-row">
             <div class="t">7:00 PM</div>
             <div class="bg-grappling thumb"></div>
-            <div><b>Pro Grappling Cup #14</b><div class="who">Sports · WCL</div></div>
+            <div><b>Pro Grappling Cup #14</b><div class="who">Pre-sale · Sports · WCL</div></div>
             <span class="badge pre">Presale $15</span>
+          </div>
+          <div class="sched-day">Sat · Dec 6</div>
+          <div class="sched-row">
+            <div class="t">All day</div>
+            <div class="bg-concrete-dreams thumb"></div>
+            <div><b>Concrete Dreams</b><div class="who">Replay · Movies · A. Morales · through Dec 8</div></div>
+            <span class="badge">Buy $10</span>
+          </div>
+          <div class="sched-row">
+            <div class="t">All day</div>
+            <div class="bg-desert-echo thumb"></div>
+            <div><b>Desert Echo</b><div class="who">Replay · Movies · M. Chen · through Dec 8</div></div>
+            <span class="badge">Buy $10</span>
           </div>
         </div>
       </div>
     </div>
-    <div class="mockcap">A small “• LIVE” mark means that show’s window is happening right now. Shows that already finished today stay on the list (greyed out) until midnight, so Alex can still see what they missed. Two shows at the same time simply sit as two rows.</div>
+    <div class="mockcap">Each row labels Pre-sale, Premiere, or Replay. “• LIVE” = that window is on now. Always available titles stay on Home (Missed it? Always available →), not on this Guide.</div>
 
     <h3>4 — Show page · pay · Library · player</h3>
     <p class="flow-intro">The main path: <b>read about the show → pay → it lands in Library → tap Watch.</b></p>
