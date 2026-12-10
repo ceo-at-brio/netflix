@@ -888,13 +888,49 @@
   footer{padding:38px 0 60px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
   footer b{color:var(--ink-soft)}
 
+  @page{
+    size:A4;
+    margin:12mm 10mm;
+  }
   @media print{
-    body{background:#fff}
-    .topbar{display:none}
-    section{page-break-inside:avoid;padding:26px 0}
-    .cover{background:#1a3a4a !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    html,body{background:#fff!important}
+    .topbar{display:none!important}
     *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-    .card,.stat,.tl-body,.tablewrap,.phone,.desk{box-shadow:none}
+    .cover{background:#1a3a4a !important}
+    .card,.stat,.tl-body,.tablewrap,.phone,.desk,.story-box,.callout,.rule{box-shadow:none!important}
+
+    /* Large journey sections can span pages — do NOT lock whole sections */
+    section{page-break-inside:auto;break-inside:auto;padding:18px 0}
+    .cover{break-after:page;page-break-after:always}
+
+    /* Keep headings with the content that follows */
+    h2,h3,h4,h5,.flow-intro,.kicker,.actbadge{
+      break-after:avoid;page-break-after:avoid;
+      break-inside:avoid;page-break-inside:avoid;
+    }
+
+    /* Keep mockups / cards / story blocks from splitting across pages */
+    .desk,.phone,.story-box,.callout,.tablewrap,.card,.stat,.rule,
+    .goldstrip .g,.sys-block,.stage,.vid-row,.safety,.mockcap,
+    .mini-stat,.settings-card,.up-file,.pillrow,
+    .grid.g2,.grid.g3,.grid.g4,.safety-grid{
+      break-inside:avoid;page-break-inside:avoid;
+    }
+
+    /* Prefer starting big mockups on a fresh page if near the bottom */
+    .desk,.phone{
+      break-before:auto;page-break-before:auto;
+    }
+
+    /* Slightly tighten tall mockups so more fit on one page */
+    .desk{margin-top:10px;margin-bottom:8px}
+    .desk-main,.side-main,.app-body{padding-top:12px!important;padding-bottom:12px!important}
+    .hero{min-height:0;height:180px}
+    .player{min-height:0;height:220px}
+    .phone{transform:scale(.92);transform-origin:top center;margin-bottom:4px}
+    .mockcap{margin-top:6px;margin-bottom:10px}
+
+    p,li{orphans:3;widows:3}
   }
 
   /* Embedded mockup assets (single-file) */
