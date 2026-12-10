@@ -888,49 +888,13 @@
   footer{padding:38px 0 60px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
   footer b{color:var(--ink-soft)}
 
-  @page{
-    size:A4;
-    margin:12mm 10mm;
-  }
   @media print{
-    html,body{background:#fff!important}
-    .topbar{display:none!important}
+    body{background:#fff}
+    .topbar{display:none}
+    section{page-break-inside:avoid;padding:26px 0}
+    .cover{background:#1a3a4a !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
     *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-    .cover{background:#1a3a4a !important}
-    .card,.stat,.tl-body,.tablewrap,.phone,.desk,.story-box,.callout,.rule{box-shadow:none!important}
-
-    /* Large journey sections can span pages — do NOT lock whole sections */
-    section{page-break-inside:auto;break-inside:auto;padding:18px 0}
-    .cover{break-after:page;page-break-after:always}
-
-    /* Keep headings with the content that follows */
-    h2,h3,h4,h5,.flow-intro,.kicker,.actbadge{
-      break-after:avoid;page-break-after:avoid;
-      break-inside:avoid;page-break-inside:avoid;
-    }
-
-    /* Keep mockups / cards / story blocks from splitting across pages */
-    .desk,.phone,.story-box,.callout,.tablewrap,.card,.stat,.rule,
-    .goldstrip .g,.sys-block,.stage,.vid-row,.safety,.mockcap,
-    .mini-stat,.settings-card,.up-file,.pillrow,
-    .grid.g2,.grid.g3,.grid.g4,.safety-grid{
-      break-inside:avoid;page-break-inside:avoid;
-    }
-
-    /* Prefer starting big mockups on a fresh page if near the bottom */
-    .desk,.phone{
-      break-before:auto;page-break-before:auto;
-    }
-
-    /* Slightly tighten tall mockups so more fit on one page */
-    .desk{margin-top:10px;margin-bottom:8px}
-    .desk-main,.side-main,.app-body{padding-top:12px!important;padding-bottom:12px!important}
-    .hero{min-height:0;height:180px}
-    .player{min-height:0;height:220px}
-    .phone{transform:scale(.92);transform-origin:top center;margin-bottom:4px}
-    .mockcap{margin-top:6px;margin-bottom:10px}
-
-    p,li{orphans:3;widows:3}
+    .card,.stat,.tl-body,.tablewrap,.phone,.desk{box-shadow:none}
   }
 
   /* Embedded mockup assets (single-file) */
@@ -952,6 +916,137 @@
   img.asset-morning-sessions{content:url('mockup-assets/morning-sessions.jpg')}
   .bg-vertical-secrets{background-image:url('mockup-assets/vertical-secrets.jpg')!important;background-size:cover;background-position:center;background-repeat:no-repeat}
   img.asset-vertical-secrets{content:url('mockup-assets/vertical-secrets.jpg')}
+
+  :root{
+    --img-acoustic-night:url('mockup-assets/acoustic-night.jpg');
+    --img-city-lines:url('mockup-assets/city-lines.jpg');
+    --img-concrete-dreams:url('mockup-assets/concrete-dreams.jpg');
+    --img-creator-avatar:url('mockup-assets/creator-avatar.jpg');
+    --img-desert-echo:url('mockup-assets/desert-echo.jpg');
+    --img-grappling:url('mockup-assets/grappling.jpg');
+    --img-midnight-ring:url('mockup-assets/midnight-ring.jpg');
+    --img-morning-sessions:url('mockup-assets/morning-sessions.jpg');
+    --img-vertical-secrets:url('mockup-assets/vertical-secrets.jpg');
+  }
+
+  /* Schedule — linear TV guide: categories down the side, shows left to right. Same colours and card look as the other mockups. */
+  .tvg-head{padding:16px 18px 12px;border-bottom:1px solid #1e2430}
+  .tvg-titlerow{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .tvg-titlerow h5{margin:0 0 2px;font-size:15px;font-weight:700;color:#fff}
+  .tvg-titlerow .sub{margin:0;font-size:12px;color:#8b93a7}
+  .tvg-step{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700}
+  .tvg-step span{padding:6px 10px;border-radius:8px;background:#1a1f2a;border:1px solid #2a3140;color:#d0d6e2;white-space:nowrap}
+  .tvg-step span.off{color:#6b7385}
+  .tvg-step b{color:#fff;white-space:nowrap}
+  .tvg-lbl{align-self:center;font-size:11px;font-weight:700;color:#8b93a7;margin-right:2px}
+  .tvg-scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .tvg-scroll::-webkit-scrollbar{display:none}
+  .tvg-scroll span,.tvg-scroll b{white-space:nowrap;flex-shrink:0}
+  .tvg-cols{display:flex;background:#0f1218;border-bottom:1px solid #1e2430;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8b93a7}
+  .tvg-cols .c1{flex:0 0 110px;padding:9px 14px;border-right:1px solid #1e2430}
+  .tvg-cols .c2{flex:1;min-width:0;display:flex;justify-content:space-between;gap:12px;padding:9px 14px;white-space:nowrap}
+  .tvg-cols .c2 span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .tvg-cols .c2 em{flex-shrink:0;font-style:normal;font-weight:600;letter-spacing:0;text-transform:none}
+  .tvg-row{display:flex;align-items:stretch;border-bottom:1px solid #1e2430}
+  .tvg-row:last-child{border-bottom:none}
+  .tvg-cat{flex:0 0 110px;display:flex;align-items:center;padding:12px 14px;background:#0f1218;border-right:1px solid #1e2430;font-size:13px;font-weight:700;color:#fff}
+  .tvg-lane{flex:1;min-width:0;display:flex;align-items:stretch;gap:10px;padding:12px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#2a3140 transparent}
+  .tvg-card{position:relative;flex:0 0 232px;display:grid;grid-template-columns:76px 1fr;background:#12161f;border:1px solid #232a38;border-radius:12px}
+  .tvg-card .thumb{position:relative;min-height:72px;border-radius:11px 0 0 11px;background:#1a1f2a center/cover no-repeat}
+  .tvg-card .thumb em{position:absolute;left:5px;top:5px;font-style:normal;font-size:9.5px;font-weight:800;letter-spacing:.04em;line-height:1.3;background:rgba(196,92,38,.9);color:#fff;padding:1px 5px;border-radius:4px}
+  .tvg-card .body{min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:10px 12px}
+  .tvg-when{font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:3px;white-space:nowrap}
+  .tvg-card.now .tvg-when{color:#fff}
+  .tvg-card.live .tvg-when{color:#ff6b4a}
+  .tvg-card b{font-size:13px;line-height:1.3;color:#fff}
+  .tvg-card .who{font-size:11px;color:#8b93a7;margin:2px 0 6px}
+  .tvg-card.stack{box-shadow:4px 4px 0 #1a1f2a,8px 8px 0 #151a24;margin-right:8px}
+  .tvg-badge{display:inline-block;font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:5px;background:#1e2a36;color:#9ec5d8;white-space:nowrap}
+  .tvg-badge.own{background:#14352e;color:#5dcaa8}
+  .tvg-badge.rent{background:#3a2e14;color:#e0b84a}
+  .tvg-badge.pre{background:#3a2218;color:#f0a57a}
+  .tvg-badge.off{background:#1a1f2a;color:#6b7385}
+  .tvg-more{position:absolute;top:-11px;right:10px;font-size:10.5px;font-weight:800;color:#fff;background:var(--accent);padding:3px 8px;border-radius:99px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.45)}
+  .tvg-sep{flex:0 0 1px;margin:2px 3px;background:#2a3140}
+  .tvg-none{align-self:center;padding:8px 4px;font-size:12px;color:#6b7385}
+  @media(max-width:720px){
+    .tvg-cols .c1,.tvg-cat{flex-basis:78px;padding-left:10px;padding-right:6px}
+    .tvg-cols .c2 em{display:none}
+  }
+
+  /* Schedule: single-day list (reuses the day-by-day list rows) */
+  .tvg-day{padding:2px 18px 12px}
+  .sched-row .t.now{color:#fff}
+  .sched-row .t small{display:block;font-size:10px;font-weight:700;color:#8b93a7}
+  @media(max-width:720px){
+    .tvg-day{padding:2px 12px 10px}
+    .tvg-day .sched-row{grid-template-columns:52px 44px 1fr}
+    .tvg-day .sched-row .thumb{width:44px;height:30px}
+    .tvg-day .sched-row .tvg-badge{grid-column:3;justify-self:start}
+  }
+
+  /* Schedule: the laptop mockup is clickable (day buttons, Prev / Next, Price, "+ more") */
+  #schedule-demo [data-tvg]{cursor:pointer;-webkit-user-select:none;user-select:none}
+  #schedule-demo .app-pills span[data-tvg]:hover,#schedule-demo .tvg-step span[data-tvg]:hover{border-color:#3a4558;color:#fff}
+  #schedule-demo .app-pills span.on[data-tvg]:hover{color:#0b0d12}
+  #schedule-demo .tvg-card.stack:hover{border-color:#3a4558}
+  #schedule-demo [data-tvg]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .tvg-frame{position:relative}
+  .tvg-pop{position:absolute;inset:0;z-index:5;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.72)}
+  .tvg-pop .tvg-sheet{margin-top:0;width:100%;max-width:440px;border-radius:14px;cursor:default}
+  .tvg-pop .tvg-sheet .grab{display:none}
+  .tvg-hint{display:none;margin-bottom:4px}
+  .tvg-live .tvg-hint{display:block}
+  .tvg-hint b,.tvg-status{color:var(--brand);font-weight:650}
+  .tvg-status{display:block;margin-bottom:4px}
+  .tvg-status:empty{display:none}
+
+  /* Schedule on a phone: linear guide, "+ more" list, single-day list */
+  .tvg-phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;align-items:start;margin-top:22px}
+  .phone .tvg-head{padding:0 4px 10px;border-bottom:none}
+  .phone .tvg-titlerow{align-items:center;flex-wrap:nowrap;margin-bottom:8px}
+  .phone .tvg-titlerow h5{margin:0;font-size:16px;font-weight:800}
+  .phone .tvg-step{gap:6px;font-size:11px}
+  .phone .tvg-step span{padding:4px 9px}
+  .tvg-guide{border:1px solid #1e2430;border-radius:12px;overflow:hidden}
+  .phone .tvg-cols{font-size:9.5px;letter-spacing:.04em}
+  .phone .tvg-cols .c1,.phone .tvg-cat{flex:0 0 62px;min-width:0;padding:8px 4px 8px 8px}
+  .phone .tvg-cat{font-size:11px}
+  .phone .tvg-cols .c2{padding:8px}
+  .phone .tvg-lane{padding:10px 8px;gap:8px;scrollbar-width:none}
+  .phone .tvg-lane::-webkit-scrollbar{display:none}
+  .phone .tvg-more{top:-9px}
+  .phone .tvg-card{flex-basis:176px;grid-template-columns:48px 1fr}
+  .phone .tvg-card .body{padding:9px 9px 9px 10px}
+  .phone .tvg-when{font-size:10px;white-space:normal}
+  .phone .tvg-card b{font-size:12.5px}
+  .tvg-dim{opacity:.28}
+  .tvg-sheet{position:relative;margin-top:-46px;background:#151a24;border:1px solid #2a3140;border-radius:18px 18px 12px 12px;padding:10px 12px 12px;box-shadow:0 -14px 30px rgba(10,12,18,.4)}
+  .tvg-sheet .grab{display:block;width:36px;height:4px;border-radius:99px;background:#3a4152;margin:0 auto 10px}
+  .tvg-sheet .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:10px}
+  .tvg-sheet .hd b{display:block;font-size:13.5px;color:#fff}
+  .tvg-sheet .hd span{font-size:11px;color:#8b93a7}
+  .tvg-sheet .hd em{flex:0 0 24px;height:24px;border-radius:50%;background:#232a38;color:#c5ccd8;font-style:normal;font-size:14px;display:flex;align-items:center;justify-content:center}
+  .tvg-srow{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;background:#12161f;border:1px solid #232a38;border-radius:12px;padding:8px;margin-bottom:8px}
+  .tvg-srow:last-child{margin-bottom:0}
+  .tvg-srow .thumb{width:52px;height:52px;border-radius:8px;background:#1a1f2a center/cover no-repeat}
+  .tvg-srow b{display:block;font-size:12.5px;color:#fff}
+  .tvg-srow .who{font-size:10.5px;color:#8b93a7;margin:1px 0 4px}
+  .tvg-srow .go{color:var(--accent);font-weight:800;font-size:16px}
+  .phone .sched-row{grid-template-columns:48px 44px 1fr;gap:9px;padding:8px 2px}
+  .phone .sched-row .t{font-size:11px}
+  .phone .sched-row .thumb{width:44px;height:32px}
+  .phone .sched-row b{font-size:12.5px}
+  .phone .sched-row .who{margin:1px 0 4px}
+  .phone .sched-day{margin:10px 2px 2px}
+
+
+  @media print{
+    .desk .tvg-lane{overflow:visible;flex-wrap:wrap;zoom:.69}
+    .tvg-phones{grid-template-columns:repeat(3,1fr);gap:10px}
+    .tvg-phones .phone{zoom:.72}
+    .tvg-row,.tvg-sheet,.tvg-phones>div{break-inside:avoid;page-break-inside:avoid}
+  }
 </style>
 </head>
 <body>
@@ -1708,19 +1803,21 @@
     <div class="mockcap">If nothing matches, Alex sees a calm message like: “No shows or creators matched ‘xyz’. Try another word.”</div>
 
     <h3>3 — Schedule (the TV Guide)</h3>
-    <p class="flow-intro">A day-by-day list of <b>Pre-sale, Premiere, and Replay</b> — like a newspaper TV guide, not a cable channel grid.</p>
+    <p class="flow-intro">A linear TV guide — <b>categories down the side, shows left to right.</b> One tap turns any day into a list.</p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>Alex opens Schedule to plan the evening. Each row shows the window type clearly: <strong>Pre-sale</strong> (pay now, watch at premiere), <strong>Premiere</strong> (live tonight — Buy / Rent), or <strong>Replay</strong> (encore Buy). A small “• LIVE” mark means that window is happening right now. Shows that already ended today stay on the list (dimmed) until midnight, so Alex can still see what they missed.</p>
-      <p>The Guide only lists dated windows — Pre-sale, Premiere, Replay. <strong>Always available</strong> shows are not here; Alex opens them from Home via <em>Missed it? Always available →</em>. Days with nothing on are skipped. Filters (Movies, Music…) and a date picker sit at the top if Alex wants to narrow the list.</p>
+      <p>Alex opens Schedule to plan the evening. It reads like a TV guide: one row per category, left to right. <strong>Watch Now</strong> comes first — shows that are already always available. Then tonight in local time (<em>Midnight Ring</em> at 8:00 PM, marked “• LIVE” while it is on) and what comes next. At the far right: the date each show becomes <strong>always available</strong>.</p>
+      <p>Nobody builds this guide by hand — a show appears because its creator set a date, so there are no empty slots. Two shows at the same time in one category share a card marked “+1 more”; one tap lists both.</p>
+      <p>Prev / Next move to another date. A day button (Today, Sat, Sun) turns the guide into a plain list of that day — easiest on a phone. Ended shows stay there (dimmed) until midnight; days with nothing on are skipped. A Price filter narrows it to a budget.</p>
     </div>
 
+    <div id="schedule-demo">
     <div class="desk">
       <div class="desk-chrome">
         <div class="desk-dots"><i></i><i></i><i></i></div>
         <div class="desk-url">inditv.com/schedule</div>
       </div>
-      <div class="desk-frame">
+      <div class="desk-frame tvg-frame">
         <div class="desk-navrow">
           <div class="logo">indi<em>TV</em></div>
           <a href="#viewer">Home</a>
@@ -1728,62 +1825,190 @@
           <a href="#viewer">Library</a>
           <div class="search">Search…</div>
         </div>
-        <div class="desk-main pad">
-          <h5>Schedule · Master TV Guide</h5>
-          <div class="sub">Pre-sale · Premiere · Replay · Times in your local clock</div>
-          <div class="app-pills" style="margin-bottom:8px">
-            <span class="on">All</span><span>Movies</span><span>Music</span><span>Sports</span><span>Specials</span>
-            <span>All upcoming dates ▾</span>
+        <div class="desk-main">
+          <div class="tvg-head">
+            <div class="tvg-titlerow">
+              <div><h5>Schedule · Master TV Guide</h5><div class="sub">Times shown in your local time</div></div>
+              <div class="tvg-step"><span class="off">‹ Prev</span><b>Today · Dec 4</b><span role="button" tabindex="0" data-tvg="step:1">Next ›</span></div>
+            </div>
+            <div class="app-pills"><span class="on" role="button" tabindex="0" data-tvg="mode:linear">Linear guide</span><span role="button" tabindex="0" data-tvg="day:0">Today</span><span role="button" tabindex="0" data-tvg="day:1">Sat Dec 5</span><span role="button" tabindex="0" data-tvg="day:2">Sun Dec 6</span></div>
+            <div class="app-pills" style="margin-top:7px"><b class="tvg-lbl">Price</b><span class="on" role="button" tabindex="0" data-tvg="price:all">All prices</span><span role="button" tabindex="0" data-tvg="price:u5">Under $5</span><span role="button" tabindex="0" data-tvg="price:5to10">$5 – $10</span><span role="button" tabindex="0" data-tvg="price:10p">$10+</span></div>
           </div>
-          <div class="sched-day">Today · Dec 4</div>
-          <div class="sched-row dim">
-            <div class="t">2:00 PM</div>
-            <div class="bg-morning-sessions thumb"></div>
-            <div><b style="color:#9aa3b5">Morning Sessions</b><div class="who">Premiere · Music · J. Lee</div></div>
-            <span class="badge" style="background:#1a1f2a;color:#6b7385">Ended</span>
+          <div class="tvg-body">
+          <div class="tvg-cols"><div class="c1">Category</div><div class="c2"><span>Watch Now → Tonight &amp; upcoming → Always available</span><em>scroll sideways →</em></div></div>
+          <div class="tvg-row">
+            <div class="tvg-cat">Movies</div>
+            <div class="tvg-lane">
+              <div class="tvg-card now"><div class="thumb" style="background-image:var(--img-desert-echo)"></div><div class="body"><div class="tvg-when">Watch Now</div><b>Desert Echo</b><div class="who">M. Chen</div><span class="tvg-badge rent">Rented · 36h</span></div></div>
+              <div class="tvg-card live stack" role="button" tabindex="0" data-tvg="stack:Movies|0|8:00 PM"><div class="thumb" style="background-image:var(--img-midnight-ring)"></div><div class="body"><div class="tvg-when">• LIVE · 8:00 PM</div><b>Midnight Ring</b><div class="who">A. Morales</div><span class="tvg-badge">Rent $5 · Buy $12</span></div><span class="tvg-more">+1 more ▾</span></div>
+              <div class="tvg-card rep"><div class="thumb" style="background-image:var(--img-midnight-ring)"></div><div class="body"><div class="tvg-when">Replay · Dec 6–8</div><b>Midnight Ring</b><div class="who">A. Morales</div><span class="tvg-badge">Buy $10</span></div></div>
+              <div class="tvg-card pre"><div class="thumb" style="background-image:var(--img-city-lines)"></div><div class="body"><div class="tvg-when">Sun · 8:00 PM</div><b>Harbor Run</b><div class="who">A. Morales</div><span class="tvg-badge pre">Presale · $10</span></div></div>
+              <div class="tvg-sep"></div>
+              <div class="tvg-card always"><div class="thumb" style="background-image:var(--img-midnight-ring)"></div><div class="body"><div class="tvg-when">Always from Dec 9</div><b>Midnight Ring</b><div class="who">A. Morales</div><span class="tvg-badge">Rent $5 · Buy $12</span></div></div>
+            </div>
           </div>
-          <div class="sched-row">
-            <div class="t">8:00 PM<span class="live">• LIVE</span></div>
-            <div class="bg-midnight-ring thumb"></div>
-            <div><b>Midnight Ring</b><div class="who">Premiere · Movies · A. Morales</div></div>
-            <span class="badge">Buy $12 · Rent $5</span>
+          <div class="tvg-row">
+            <div class="tvg-cat">Music</div>
+            <div class="tvg-lane">
+              <div class="tvg-card now"><div class="thumb" style="background-image:var(--img-acoustic-night)"></div><div class="body"><div class="tvg-when">Watch Now</div><b>Acoustic Night Live</b><div class="who">D. Brooks</div><span class="tvg-badge own">Owned</span></div></div>
+              <div class="tvg-sep"></div>
+              <div class="tvg-card always"><div class="thumb" style="background-image:var(--img-morning-sessions)"></div><div class="body"><div class="tvg-when">Always from Dec 6</div><b>Morning Sessions</b><div class="who">J. Lee</div><span class="tvg-badge">Buy $6</span></div></div>
+            </div>
           </div>
-          <div class="sched-row">
-            <div class="t">8:00 PM<span class="live">• LIVE</span></div>
-            <div class="bg-acoustic-night thumb"></div>
-            <div><b>Acoustic Night Live</b><div class="who">Premiere · Music · D. Brooks</div></div>
-            <span class="badge own">Owned</span>
+          <div class="tvg-row">
+            <div class="tvg-cat">Sports</div>
+            <div class="tvg-lane">
+              <div class="tvg-card now"><div class="thumb" style="background-image:var(--img-grappling)"></div><div class="body"><div class="tvg-when">Watch Now</div><b>Pro Grappling Cup #13</b><div class="who">WCL</div><span class="tvg-badge">Rent $4 · Buy $10</span></div></div>
+              <div class="tvg-card pre"><div class="thumb" style="background-image:var(--img-grappling)"></div><div class="body"><div class="tvg-when">Tomorrow · 7:00 PM</div><b>Pro Grappling Cup #14</b><div class="who">WCL</div><span class="tvg-badge pre">Presale · $15</span></div></div>
+              <div class="tvg-sep"></div>
+              <div class="tvg-card always"><div class="thumb" style="background-image:var(--img-grappling)"></div><div class="body"><div class="tvg-when">Always from Dec 8</div><b>Pro Grappling Cup #14</b><div class="who">WCL</div><span class="tvg-badge">Buy $15</span></div></div>
+            </div>
           </div>
-          <div class="sched-row">
-            <div class="t">9:00 PM</div>
-            <div class="bg-city-lines thumb"></div>
-            <div><b>City Lines (Pilot)</b><div class="who">Pre-sale · Specials · K. Patel</div></div>
-            <span class="badge pre">Presale $8</span>
+          <div class="tvg-row">
+            <div class="tvg-cat">Specials</div>
+            <div class="tvg-lane">
+              <div class="tvg-card now"><div class="thumb" style="background-image:var(--img-vertical-secrets)"><em>9:16</em></div><div class="body"><div class="tvg-when">Watch Now</div><b>60-Sec Secrets</b><div class="who">VertiDrama</div><span class="tvg-badge own">Owned</span></div></div>
+              <div class="tvg-card pre"><div class="thumb" style="background-image:var(--img-city-lines)"></div><div class="body"><div class="tvg-when">Today · 9:00 PM</div><b>City Lines (Pilot)</b><div class="who">K. Patel</div><span class="tvg-badge pre">Presale · $8</span></div></div>
+              <div class="tvg-sep"></div>
+              <div class="tvg-card always"><div class="thumb" style="background-image:var(--img-city-lines)"></div><div class="body"><div class="tvg-when">Always from Dec 7</div><b>City Lines (Pilot)</b><div class="who">K. Patel</div><span class="tvg-badge">Buy $8</span></div></div>
+            </div>
           </div>
-          <div class="sched-day">Tomorrow · Dec 5</div>
-          <div class="sched-row">
-            <div class="t">7:00 PM</div>
-            <div class="bg-grappling thumb"></div>
-            <div><b>Pro Grappling Cup #14</b><div class="who">Pre-sale · Sports · WCL</div></div>
-            <span class="badge pre">Presale $15</span>
-          </div>
-          <div class="sched-day">Sat · Dec 6</div>
-          <div class="sched-row">
-            <div class="t">All day</div>
-            <div class="bg-concrete-dreams thumb"></div>
-            <div><b>Concrete Dreams</b><div class="who">Replay · Movies · A. Morales · through Dec 8</div></div>
-            <span class="badge">Buy $10</span>
-          </div>
-          <div class="sched-row">
-            <div class="t">All day</div>
-            <div class="bg-desert-echo thumb"></div>
-            <div><b>Desert Echo</b><div class="who">Replay · Movies · M. Chen · through Dec 8</div></div>
-            <span class="badge">Buy $10</span>
           </div>
         </div>
       </div>
     </div>
-    <div class="mockcap">Each row labels Pre-sale, Premiere, or Replay. “• LIVE” = that window is on now. Always available titles stay on Home (Missed it? Always available →), not on this Guide.</div>
+    <div class="mockcap"><span class="tvg-status"></span><span class="tvg-hint"><b>Try it — this screen is clickable.</b> Click a day, Prev / Next, a Price button or “+1 more”. “Linear guide” brings you back.</span><span class="tvg-screen">Scroll a row sideways to see more — the Movies row continues to the right. </span>The thin line in each row marks where the always-available dates begin.</div>
+    </div>
+
+    <div class="tvg-phones">
+      <div>
+        <div class="phone">
+          <div class="ph-top"><span>9:41</span><span>▮▮▮ ⌁</span></div>
+          <div class="tvg-head">
+            <div class="tvg-titlerow">
+              <div><h5>Master TV Guide</h5></div>
+              <div class="tvg-step"><span class="off">‹</span><b>Dec 4</b><span>›</span></div>
+            </div>
+            <div class="app-pills tvg-scroll"><span class="on">Linear guide</span><span>Today</span><span>Sat Dec 5</span><span>Sun Dec 6</span></div>
+            <div class="app-pills tvg-scroll" style="margin-top:7px"><b class="tvg-lbl">Price</b><span class="on">All prices</span><span>Under $5</span><span>$5 – $10</span><span>$10+</span></div>
+          </div>
+          <div class="tvg-guide">
+            <div class="tvg-cols"><div class="c1"></div><div class="c2"><span>Watch Now → Upcoming → Always</span></div></div>
+            <div class="tvg-row">
+              <div class="tvg-cat">Movies</div>
+              <div class="tvg-lane">
+                <div class="tvg-card now"><div class="thumb" style="background-image:var(--img-desert-echo)"></div><div class="body"><div class="tvg-when">Watch Now</div><b>Desert Echo</b><div class="who">M. Chen</div><span class="tvg-badge rent">Rented · 36h</span></div></div>
+                <div class="tvg-card live stack"><div class="thumb" style="background-image:var(--img-midnight-ring)"></div><div class="body"><div class="tvg-when">• LIVE · 8:00 PM</div><b>Midnight Ring</b><div class="who">A. Morales</div><span class="tvg-badge">Rent $5 · Buy $12</span></div><span class="tvg-more">+1 more ▾</span></div>
+                <div class="tvg-card rep"><div class="thumb" style="background-image:var(--img-midnight-ring)"></div><div class="body"><div class="tvg-when">Replay · Dec 6–8</div><b>Midnight Ring</b><div class="who">A. Morales</div><span class="tvg-badge">Buy $10</span></div></div>
+                <div class="tvg-card pre"><div class="thumb" style="background-image:var(--img-city-lines)"></div><div class="body"><div class="tvg-when">Sun · 8:00 PM</div><b>Harbor Run</b><div class="who">A. Morales</div><span class="tvg-badge pre">Presale · $10</span></div></div>
+                <div class="tvg-sep"></div>
+                <div class="tvg-card always"><div class="thumb" style="background-image:var(--img-midnight-ring)"></div><div class="body"><div class="tvg-when">Always from Dec 9</div><b>Midnight Ring</b><div class="who">A. Morales</div><span class="tvg-badge">Rent $5 · Buy $12</span></div></div>
+              </div>
+            </div>
+            <div class="tvg-row">
+              <div class="tvg-cat">Music</div>
+              <div class="tvg-lane">
+                <div class="tvg-card now"><div class="thumb" style="background-image:var(--img-acoustic-night)"></div><div class="body"><div class="tvg-when">Watch Now</div><b>Acoustic Night Live</b><div class="who">D. Brooks</div><span class="tvg-badge own">Owned</span></div></div>
+                <div class="tvg-sep"></div>
+                <div class="tvg-card always"><div class="thumb" style="background-image:var(--img-morning-sessions)"></div><div class="body"><div class="tvg-when">Always from Dec 6</div><b>Morning Sessions</b><div class="who">J. Lee</div><span class="tvg-badge">Buy $6</span></div></div>
+              </div>
+            </div>
+            <div class="tvg-row">
+              <div class="tvg-cat">Sports</div>
+              <div class="tvg-lane">
+                <div class="tvg-card now"><div class="thumb" style="background-image:var(--img-grappling)"></div><div class="body"><div class="tvg-when">Watch Now</div><b>Pro Grappling Cup #13</b><div class="who">WCL</div><span class="tvg-badge">Rent $4 · Buy $10</span></div></div>
+                <div class="tvg-card pre"><div class="thumb" style="background-image:var(--img-grappling)"></div><div class="body"><div class="tvg-when">Tomorrow · 7:00 PM</div><b>Pro Grappling Cup #14</b><div class="who">WCL</div><span class="tvg-badge pre">Presale · $15</span></div></div>
+                <div class="tvg-sep"></div>
+                <div class="tvg-card always"><div class="thumb" style="background-image:var(--img-grappling)"></div><div class="body"><div class="tvg-when">Always from Dec 8</div><b>Pro Grappling Cup #14</b><div class="who">WCL</div><span class="tvg-badge">Buy $15</span></div></div>
+              </div>
+            </div>
+            <div class="tvg-row">
+              <div class="tvg-cat">Specials</div>
+              <div class="tvg-lane">
+                <div class="tvg-card now"><div class="thumb" style="background-image:var(--img-vertical-secrets)"><em>9:16</em></div><div class="body"><div class="tvg-when">Watch Now</div><b>60-Sec Secrets</b><div class="who">VertiDrama</div><span class="tvg-badge own">Owned</span></div></div>
+                <div class="tvg-card pre"><div class="thumb" style="background-image:var(--img-city-lines)"></div><div class="body"><div class="tvg-when">Today · 9:00 PM</div><b>City Lines (Pilot)</b><div class="who">K. Patel</div><span class="tvg-badge pre">Presale · $8</span></div></div>
+                <div class="tvg-sep"></div>
+                <div class="tvg-card always"><div class="thumb" style="background-image:var(--img-city-lines)"></div><div class="body"><div class="tvg-when">Always from Dec 7</div><b>City Lines (Pilot)</b><div class="who">K. Patel</div><span class="tvg-badge">Buy $8</span></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="ph-tabs"><div>Home</div><div class="on">Schedule</div><div>Library</div></div>
+        </div>
+        <div class="mockcap">On a phone the category stays on the left while Alex swipes each row sideways. Tapping a card opens its Show page.</div>
+      </div>
+      <div>
+        <div class="phone">
+          <div class="ph-top"><span>9:41</span><span>▮▮▮ ⌁</span></div>
+          <div class="tvg-dim">
+            <div class="tvg-head">
+              <div class="tvg-titlerow">
+                <div><h5>Master TV Guide</h5></div>
+                <div class="tvg-step"><span class="off">‹</span><b>Dec 4</b><span>›</span></div>
+              </div>
+              <div class="app-pills tvg-scroll"><span class="on">Linear guide</span><span>Today</span><span>Sat Dec 5</span><span>Sun Dec 6</span></div>
+              <div class="app-pills tvg-scroll" style="margin-top:7px"><b class="tvg-lbl">Price</b><span class="on">All prices</span><span>Under $5</span><span>$5 – $10</span><span>$10+</span></div>
+            </div>
+            <div class="tvg-guide">
+              <div class="tvg-cols"><div class="c1"></div><div class="c2"><span>Watch Now → Upcoming → Always</span></div></div>
+              <div class="tvg-row">
+                <div class="tvg-cat">Movies</div>
+                <div class="tvg-lane">
+                  <div class="tvg-card now"><div class="thumb" style="background-image:var(--img-desert-echo)"></div><div class="body"><div class="tvg-when">Watch Now</div><b>Desert Echo</b><div class="who">M. Chen</div><span class="tvg-badge rent">Rented · 36h</span></div></div>
+                  <div class="tvg-card live stack"><div class="thumb" style="background-image:var(--img-midnight-ring)"></div><div class="body"><div class="tvg-when">• LIVE · 8:00 PM</div><b>Midnight Ring</b><div class="who">A. Morales</div><span class="tvg-badge">Rent $5 · Buy $12</span></div><span class="tvg-more">+1 more ▾</span></div>
+                  <div class="tvg-card rep"><div class="thumb" style="background-image:var(--img-midnight-ring)"></div><div class="body"><div class="tvg-when">Replay · Dec 6–8</div><b>Midnight Ring</b><div class="who">A. Morales</div><span class="tvg-badge">Buy $10</span></div></div>
+                  <div class="tvg-card pre"><div class="thumb" style="background-image:var(--img-city-lines)"></div><div class="body"><div class="tvg-when">Sun · 8:00 PM</div><b>Harbor Run</b><div class="who">A. Morales</div><span class="tvg-badge pre">Presale · $10</span></div></div>
+                  <div class="tvg-sep"></div>
+                  <div class="tvg-card always"><div class="thumb" style="background-image:var(--img-midnight-ring)"></div><div class="body"><div class="tvg-when">Always from Dec 9</div><b>Midnight Ring</b><div class="who">A. Morales</div><span class="tvg-badge">Rent $5 · Buy $12</span></div></div>
+                </div>
+              </div>
+              <div class="tvg-row">
+                <div class="tvg-cat">Music</div>
+                <div class="tvg-lane">
+                  <div class="tvg-card now"><div class="thumb" style="background-image:var(--img-acoustic-night)"></div><div class="body"><div class="tvg-when">Watch Now</div><b>Acoustic Night Live</b><div class="who">D. Brooks</div><span class="tvg-badge own">Owned</span></div></div>
+                  <div class="tvg-sep"></div>
+                  <div class="tvg-card always"><div class="thumb" style="background-image:var(--img-morning-sessions)"></div><div class="body"><div class="tvg-when">Always from Dec 6</div><b>Morning Sessions</b><div class="who">J. Lee</div><span class="tvg-badge">Buy $6</span></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tvg-sheet">
+            <i class="grab"></i>
+            <div class="hd"><div><b>Movies · Today · 8:00 PM</b><span>2 shows start at this time</span></div><em>×</em></div>
+            <div class="tvg-srow"><div class="thumb" style="background-image:var(--img-midnight-ring)"></div><div><b>Midnight Ring</b><div class="who">Premiere · A. Morales</div><span class="tvg-badge">Rent $5 · Buy $12</span></div><span class="go">›</span></div>
+            <div class="tvg-srow"><div class="thumb" style="background-image:var(--img-concrete-dreams)"></div><div><b>Concrete Dreams</b><div class="who">Replay · A. Morales</div><span class="tvg-badge">Buy $10</span></div><span class="go">›</span></div>
+          </div>
+          <div class="ph-tabs"><div>Home</div><div class="on">Schedule</div><div>Library</div></div>
+        </div>
+        <div class="mockcap">Two Movies start at 8:00 PM. Tapping “+1 more” opens this short list. Several Watch Now shows in one category stack the same way.</div>
+      </div>
+      <div>
+        <div class="phone">
+          <div class="ph-top"><span>9:41</span><span>▮▮▮ ⌁</span></div>
+          <div class="tvg-head">
+            <div class="tvg-titlerow">
+              <div><h5>Master TV Guide</h5></div>
+              <div class="tvg-step"><span class="off">‹</span><b>Dec 4</b><span>›</span></div>
+            </div>
+            <div class="app-pills tvg-scroll"><span>Linear guide</span><span class="on">Today</span><span>Sat Dec 5</span><span>Sun Dec 6</span></div>
+            <div class="app-pills tvg-scroll" style="margin-top:7px"><b class="tvg-lbl">Price</b><span class="on">All prices</span><span>Under $5</span><span>$5 – $10</span><span>$10+</span></div>
+          </div>
+          <div class="tvg-daylist">
+          <div class="sched-day">Today · Dec 4</div>
+          <div class="sched-row dim"><div class="t">2:00 PM</div><div class="thumb" style="background-image:var(--img-morning-sessions)"></div><div><b>Morning Sessions</b><div class="who">Music · J. Lee</div><span class="tvg-badge off">Ended</span></div></div>
+          <div class="sched-row"><div class="t">8:00 PM<span class="live">• LIVE</span></div><div class="thumb" style="background-image:var(--img-midnight-ring)"></div><div><b>Midnight Ring</b><div class="who">Movies · A. Morales</div><span class="tvg-badge">Rent $5 · Buy $12</span></div></div>
+          <div class="sched-row"><div class="t">8:00 PM<span class="live">• LIVE</span></div><div class="thumb" style="background-image:var(--img-concrete-dreams)"></div><div><b>Concrete Dreams</b><div class="who">Movies · A. Morales</div><span class="tvg-badge">Replay · Buy $10</span></div></div>
+          <div class="sched-row"><div class="t">9:00 PM</div><div class="thumb" style="background-image:var(--img-city-lines)"></div><div><b>City Lines (Pilot)</b><div class="who">Specials · K. Patel</div><span class="tvg-badge pre">Presale · $8</span></div></div>
+          <div class="sched-day">Watch Now · always available</div>
+          <div class="sched-row"><div class="t now">Now</div><div class="thumb" style="background-image:var(--img-desert-echo)"></div><div><b>Desert Echo</b><div class="who">Movies · M. Chen</div><span class="tvg-badge rent">Rented · 36h</span></div></div>
+          <div class="sched-row"><div class="t now">Now</div><div class="thumb" style="background-image:var(--img-acoustic-night)"></div><div><b>Acoustic Night Live</b><div class="who">Music · D. Brooks</div><span class="tvg-badge own">Owned</span></div></div>
+          <div class="sched-row"><div class="t now">Now</div><div class="thumb" style="background-image:var(--img-grappling)"></div><div><b>Pro Grappling Cup #13</b><div class="who">Sports · WCL</div><span class="tvg-badge">Rent $4 · Buy $10</span></div></div>
+          <div class="sched-row"><div class="t now">Now</div><div class="thumb" style="background-image:var(--img-vertical-secrets)"></div><div><b>60-Sec Secrets</b><div class="who">Specials · VertiDrama</div><span class="tvg-badge own">Owned</span></div></div>
+          </div>
+          <div class="ph-tabs"><div>Home</div><div class="on">Schedule</div><div>Library</div></div>
+        </div>
+        <div class="mockcap">Tap a day (or Prev / Next) for a plain list of that day. Two shows at the same time simply sit as two rows. The greyed-out show ended earlier today.</div>
+      </div>
+    </div>
 
     <h3>4 — Show page · pay · Library · player</h3>
     <p class="flow-intro">The main path: <b>read about the show → pay → it lands in Library → tap Watch.</b></p>
@@ -2320,5 +2545,151 @@
   </div>
 </footer>
 
+<script>
+/* Schedule mockup only: makes the laptop TV-guide screen (id="schedule-demo") clickable.
+   It re-draws the same markup that is already in the page; nothing else on the page is touched. */
+(function(){
+  var root=document.getElementById('schedule-demo'); if(!root||!root.querySelector) return;
+  var head=root.querySelector('.tvg-head'), body=root.querySelector('.tvg-body'), frame=root.querySelector('.tvg-frame'), note=root.querySelector('.tvg-status');
+  if(!head||!body||!frame) return;
+  var DATES=[{"label": "Today · Dec 4", "chip": "Today"}, {"label": "Sat · Dec 5", "chip": "Sat Dec 5"}, {"label": "Sun · Dec 6", "chip": "Sun Dec 6"}, {"label": "Mon · Dec 7", "chip": "Mon Dec 7"}, {"label": "Tue · Dec 8", "chip": "Tue Dec 8"}, {"label": "Wed · Dec 9", "chip": "Wed Dec 9"}];
+  var CATS=["Movies", "Music", "Sports", "Specials"];
+  var ITEMS=[{"cat": "Movies", "type": "now", "img": "desert-echo", "title": "Desert Echo", "who": "M. Chen", "bcls": "rent", "badge": "Rented · 36h", "prices": null}, {"cat": "Movies", "type": "timed", "date": 0, "time": "8:00 PM", "mins": 1200, "live": true, "stage": "Premiere", "kind": "live", "when": "• LIVE · 8:00 PM", "img": "midnight-ring", "title": "Midnight Ring", "who": "A. Morales", "bcls": "", "badge": "Rent $5 · Buy $12", "prices": [5, 12]}, {"cat": "Movies", "type": "timed", "date": 0, "time": "8:00 PM", "mins": 1200, "live": true, "stage": "Replay", "kind": "live", "when": "• LIVE · 8:00 PM", "img": "concrete-dreams", "title": "Concrete Dreams", "who": "A. Morales", "bcls": "", "badge": "Buy $10", "dayBadge": "Replay · Buy $10", "prices": [10]}, {"cat": "Movies", "type": "window", "date": 2, "end": 4, "range": "Dec 6–8", "kind": "rep", "when": "Replay · Dec 6–8", "img": "midnight-ring", "title": "Midnight Ring", "who": "A. Morales", "bcls": "", "badge": "Buy $10", "prices": [10]}, {"cat": "Movies", "type": "timed", "date": 2, "time": "8:00 PM", "mins": 1200, "stage": "Premiere", "kind": "pre", "when": "Sun · 8:00 PM", "img": "city-lines", "title": "Harbor Run", "who": "A. Morales", "bcls": "pre", "badge": "Presale · $10", "prices": [10]}, {"cat": "Movies", "type": "always", "date": 5, "from": "Dec 9", "when": "Always from Dec 9", "img": "midnight-ring", "title": "Midnight Ring", "who": "A. Morales", "bcls": "", "badge": "Rent $5 · Buy $12", "prices": [5, 12]}, {"cat": "Music", "type": "now", "img": "acoustic-night", "title": "Acoustic Night Live", "who": "D. Brooks", "bcls": "own", "badge": "Owned", "prices": null}, {"cat": "Music", "type": "ended", "date": 0, "time": "2:00 PM", "mins": 840, "img": "morning-sessions", "title": "Morning Sessions", "who": "J. Lee"}, {"cat": "Music", "type": "always", "date": 2, "from": "Dec 6", "when": "Always from Dec 6", "img": "morning-sessions", "title": "Morning Sessions", "who": "J. Lee", "bcls": "", "badge": "Buy $6", "prices": [6]}, {"cat": "Sports", "type": "now", "img": "grappling", "title": "Pro Grappling Cup #13", "who": "WCL", "bcls": "", "badge": "Rent $4 · Buy $10", "prices": [4, 10]}, {"cat": "Sports", "type": "timed", "date": 1, "time": "7:00 PM", "mins": 1140, "stage": "Premiere", "kind": "pre", "when": "Tomorrow · 7:00 PM", "img": "grappling", "title": "Pro Grappling Cup #14", "who": "WCL", "bcls": "pre", "badge": "Presale · $15", "prices": [15]}, {"cat": "Sports", "type": "always", "date": 4, "from": "Dec 8", "when": "Always from Dec 8", "img": "grappling", "title": "Pro Grappling Cup #14", "who": "WCL", "bcls": "", "badge": "Buy $15", "prices": [15]}, {"cat": "Specials", "type": "now", "img": "vertical-secrets", "title": "60-Sec Secrets", "who": "VertiDrama", "bcls": "own", "badge": "Owned", "prices": null, "vert": true}, {"cat": "Specials", "type": "timed", "date": 0, "time": "9:00 PM", "mins": 1260, "stage": "Premiere", "kind": "pre", "when": "Today · 9:00 PM", "img": "city-lines", "title": "City Lines (Pilot)", "who": "K. Patel", "bcls": "pre", "badge": "Presale · $8", "prices": [8]}, {"cat": "Specials", "type": "always", "date": 3, "from": "Dec 7", "when": "Always from Dec 7", "img": "city-lines", "title": "City Lines (Pilot)", "who": "K. Patel", "bcls": "", "badge": "Buy $8", "prices": [8]}];
+  var PRICES=[['all','All prices'],['u5','Under $5'],['5to10','$5 – $10'],['10p','$10+']];
+  var BTN=' role="button" tabindex="0" data-tvg="';
+  var SEP='<div class="tvg-sep"></div>';
+  var S={mode:'linear',date:0,price:'all',chip:0,pop:null};
+
+  function pass(i){
+    if(S.price==='all'||!i.prices) return true;
+    return i.prices.some(function(p){return S.price==='u5'?p<5:S.price==='5to10'?(p>=5&&p<=10):p>=10;});
+  }
+  function badge(i,txt){return '<span class="tvg-badge'+(i.bcls?' '+i.bcls:'')+'">'+(txt||i.badge)+'</span>';}
+  function thumb(i,tag){return '<div class="thumb" style="background-image:var(--img-'+i.img+')">'+(tag||'')+'</div>';}
+  function card(i,stack){
+    var kind=i.type==='now'?'now':i.type==='always'?'always':i.kind;
+    var when=i.type==='now'?'Watch Now':i.when;
+    return '<div class="tvg-card '+kind+(stack?' stack"'+BTN+'stack:'+stack.key+'"':'"')+'>'
+      +thumb(i,i.vert?'<em>9:16</em>':'')
+      +'<div class="body"><div class="tvg-when">'+when+'</div><b>'+i.title+'</b>'
+      +'<div class="who">'+i.who+'</div>'+badge(i)+'</div>'
+      +(stack?'<span class="tvg-more">+'+(stack.n-1)+' more ▾</span>':'')
+      +'</div>';
+  }
+  function headHtml(){
+    var lab=(S.mode==='linear'&&S.date>0?'From ':'')+DATES[S.date].label;
+    function step(dir,txt){
+      var ok=dir<0?S.date>0:S.date<DATES.length-1;
+      return ok?'<span'+BTN+'step:'+dir+'">'+txt+'</span>':'<span class="off">'+txt+'</span>';
+    }
+    var chips='<span'+(S.mode==='linear'?' class="on"':'')+BTN+'mode:linear">Linear guide</span>';
+    for(var k=S.chip;k<S.chip+3;k++) chips+='<span'+(S.mode==='day'&&S.date===k?' class="on"':'')+BTN+'day:'+k+'">'+DATES[k].chip+'</span>';
+    var pr=PRICES.map(function(p){return '<span'+(S.price===p[0]?' class="on"':'')+BTN+'price:'+p[0]+'">'+p[1]+'</span>';}).join('');
+    return '<div class="tvg-titlerow"><div><h5>Schedule · Master TV Guide</h5><div class="sub">Times shown in your local time</div></div>'
+      +'<div class="tvg-step">'+step(-1,'‹ Prev')+'<b>'+lab+'</b>'+step(1,'Next ›')+'</div></div>'
+      +'<div class="app-pills">'+chips+'</div>'
+      +'<div class="app-pills" style="margin-top:7px"><b class="tvg-lbl">Price</b>'+pr+'</div>';
+  }
+  function linearHtml(){
+    var mid=S.date===0?'Tonight &amp; upcoming':'From '+DATES[S.date].chip;
+    var h='<div class="tvg-cols"><div class="c1">Category</div><div class="c2"><span>Watch Now → '+mid
+      +' → Always available</span><em>scroll sideways →</em></div></div>';
+    CATS.forEach(function(c){
+      var mine=ITEMS.filter(function(i){return i.cat===c&&pass(i);});
+      var out=mine.filter(function(i){return i.type==='now';}).map(function(i){return card(i);});
+      var sched=mine.filter(function(i){return (i.type==='timed'&&i.date>=S.date)||(i.type==='window'&&i.end>=S.date);});
+      sched.sort(function(a,b){return a.date-b.date||(a.type==='window'?0:1)-(b.type==='window'?0:1)||(a.mins||0)-(b.mins||0);});
+      for(var k=0;k<sched.length;k++){
+        var a=sched[k],n=1;
+        if(a.type==='timed'){while(k+n<sched.length&&sched[k+n].type==='timed'&&sched[k+n].date===a.date&&sched[k+n].time===a.time)n++;}
+        out.push(card(a,n>1?{key:c+'|'+a.date+'|'+a.time,n:n}:null));
+        k+=n-1;
+      }
+      var al=mine.filter(function(i){return i.type==='always';});
+      if(al.length){out.push(SEP);al.forEach(function(i){out.push(card(i));});}
+      if(!out.length) out.push('<div class="tvg-none">Nothing in this price range.</div>');
+      h+='<div class="tvg-row"><div class="tvg-cat">'+c+'</div><div class="tvg-lane">'+out.join('')+'</div></div>';
+    });
+    return h;
+  }
+  function dayRow(t,i,b,dim){
+    return '<div class="sched-row'+(dim?' dim':'')+'">'+t+thumb(i)+'<div><b>'+i.title+'</b><div class="who">'+i.cat+' · '+i.who+'</div></div>'+b+'</div>';
+  }
+  function dayHtml(){
+    var d=S.date,rows=[];
+    ITEMS.forEach(function(i){
+      if(!pass(i)) return;
+      if(i.type==='ended'&&i.date===d) rows.push([0,i.mins,dayRow('<div class="t">'+i.time+'</div>',i,'<span class="tvg-badge off">Ended</span>',true)]);
+      else if(i.type==='window'&&i.date<=d&&i.end>=d) rows.push([-1,0,dayRow('<div class="t">Replay<small>'+i.range+'</small></div>',i,badge(i))]);
+      else if(i.type==='timed'&&i.date===d) rows.push([0,i.mins,dayRow('<div class="t">'+i.time+(i.live?'<span class="live">• LIVE</span>':'')+'</div>',i,badge(i,i.dayBadge))]);
+      else if(i.type==='always'&&i.date===d) rows.push([1,0,dayRow('<div class="t">Always<small>from '+i.from+'</small></div>',i,badge(i))]);
+    });
+    rows.sort(function(a,b){return a[0]-b[0]||a[1]-b[1];});
+    var now=ITEMS.filter(function(i){return i.type==='now'&&pass(i);}).map(function(i){return dayRow('<div class="t now">Now</div>',i,badge(i));});
+    return '<div class="tvg-day"><div class="sched-day">'+DATES[d].label+'</div>'
+      +(rows.length?rows.map(function(r){return r[2];}).join(''):'<div class="tvg-none">Nothing scheduled on this day in this price range.</div>')
+      +'<div class="sched-day">Watch Now · always available</div>'
+      +(now.length?now.join(''):'<div class="tvg-none">Nothing in this price range.</div>')+'</div>';
+  }
+  function popHtml(key){
+    var p=key.split('|'),d=+p[1];
+    var its=ITEMS.filter(function(i){return i.cat===p[0]&&i.type==='timed'&&i.date===d&&i.time===p[2]&&pass(i);});
+    return '<div class="tvg-sheet"><i class="grab"></i><div class="hd"><div><b>'+p[0]+' · '+DATES[d].chip+' · '+p[2]+'</b><span>'+its.length+' shows start at this time</span></div><em'+BTN+'close">×</em></div>'
+      +its.map(function(i){return '<div class="tvg-srow">'+thumb(i)+'<div><b>'+i.title+'</b><div class="who">'+i.stage+' · '+i.who+'</div>'+badge(i)+'</div><span class="go">›</span></div>';}).join('')
+      +'</div>';
+  }
+  function statusText(){
+    var s=[];
+    if(S.pop){
+      var p=S.pop.split('|'),n=ITEMS.filter(function(i){return i.cat===p[0]&&i.type==='timed'&&i.date===+p[1]&&i.time===p[2]&&pass(i);}).length;
+      s.push('Now showing: the '+n+' shows in '+p[0]+' that start at '+p[2]+'.');
+    }
+    else if(S.mode==='day') s.push('Now showing: a plain list for '+DATES[S.date].label+', with Watch Now underneath.');
+    else if(S.date>0) s.push('Now showing: the guide from '+DATES[S.date].label+' onward. Watch Now and the always-available dates stay.');
+    if(S.price!=='all') PRICES.forEach(function(p){if(p[0]===S.price) s.push('Price filter: '+p[1]+'. Shows already in Alex’s Library stay.');});
+    return s.join(' ');
+  }
+  function render(){
+    head.innerHTML=headHtml();
+    body.innerHTML=S.mode==='linear'?linearHtml():dayHtml();
+    if(note) note.textContent=statusText();
+    var old=frame.querySelector('.tvg-pop'); if(old) frame.removeChild(old);
+    if(S.pop){
+      var el=document.createElement('div'); el.className='tvg-pop'; el.setAttribute('data-tvg','close');
+      el.innerHTML=popHtml(S.pop); frame.appendChild(el);
+    }
+  }
+  function act(a){
+    var k=a.indexOf(':'),name=k<0?a:a.slice(0,k),v=k<0?'':a.slice(k+1);
+    if(name==='stack'){S.pop=v;}
+    else{
+      S.pop=null;
+      if(name==='mode'){S.mode='linear';S.date=0;}
+      else if(name==='day'){S.mode='day';S.date=+v;}
+      else if(name==='step'){S.date=Math.max(0,Math.min(DATES.length-1,S.date+(+v)));}
+      else if(name==='price'){S.price=v;}
+    }
+    if(S.date<S.chip) S.chip=S.date;
+    if(S.date>S.chip+2) S.chip=S.date-2;
+    render();
+  }
+  function target(e){
+    var el=e.target&&e.target.closest?e.target.closest('[data-tvg]'):null;
+    if(!el||!root.contains(el)) return null;
+    if(el.className==='tvg-pop'&&e.target!==el) return null;
+    return el;
+  }
+  root.addEventListener('click',function(e){var el=target(e); if(el) act(el.getAttribute('data-tvg'));});
+  root.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&S.pop){S.pop=null;render();return;}
+    if(e.key!=='Enter'&&e.key!==' ') return;
+    var el=target(e); if(!el) return;
+    e.preventDefault();
+    var a=el.getAttribute('data-tvg'); act(a);
+    var again=root.querySelector('[data-tvg="'+a+'"]'); if(again) again.focus();
+  });
+  root.className+=' tvg-live';
+})();
+</script>
 </body>
 </html>
