@@ -2527,8 +2527,8 @@
     <p class="flow-intro">This is the money desk. <b>Stripe collects the money into indiTV; you pay creators yourself outside the website.</b></p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>Every successful viewer payment lands in indiTV’s Stripe account and shows up here as a row: order number, buyer email, show, creator, Purchase or Rent, total paid, and a rough split (about 70% creator / 30% indiTV after card fees).</p>
-      <p>You filter by creator or date, hit <strong>Export CSV</strong> (download spreadsheet), open it in Excel or Sheets, and pay creators however you usually pay people (bank, Venmo, check). <strong>V1: all sales final — no refunds.</strong> There is no Refund button in Admin, no Stripe refund webhook, and no automatic Library revoke. If a rare card dispute appears in Stripe, you handle it outside the product and may suspend that viewer. Creators only see a look-only earnings summary in their tools.</p>
+      <p>Every successful viewer payment lands in indiTV’s Stripe account and shows up here as a row: order number, buyer email, show, creator, Purchase or Rent, total paid, and the split — <strong>~70% creator / ~30% indiTV</strong> after card fees (final for V1).</p>
+      <p>You filter by creator and date range, then see a clear <strong>Total owed</strong> for that filter (creator share × selected orders). Hit <strong>Export CSV</strong> — the spreadsheet includes the same line items plus that summary total — open it in Excel or Sheets, and pay creators however you usually pay people (bank, Venmo, check). <strong>V1: all sales final — no refunds.</strong> There is no Refund button in Admin, no Stripe refund webhook, and no automatic Library revoke. If a rare card dispute appears in Stripe, you handle it outside the product and may suspend that viewer. Creators only see a look-only earnings summary in their tools.</p>
     </div>
 
     <div class="desk light">
@@ -2550,12 +2550,16 @@
           </div>
           <div class="side-main">
             <h5>Transactions (purchases only)</h5>
-            <div class="sub" style="color:var(--muted)!important">Paid orders · estimated 70% / 30% after card fees</div>
+            <div class="sub" style="color:var(--muted)!important">Paid orders · ~70% creator / ~30% indiTV after card fees (final)</div>
             <div class="tx-toolbar">
               <div class="inp">Search email / Order ID…</div>
-              <div class="inp">Date ▾</div>
+              <div class="inp">Dec 1 – Dec 7 ▾</div>
               <div class="inp">Creator ▾ A. Morales</div>
               <button class="export">Export CSV</button>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:10px 12px;margin:0 0 12px;border:1px solid var(--line);border-radius:10px;background:#fff">
+              <div style="font-size:13px;color:var(--ink-soft)">Filtered · A. Morales Films · Dec 1–7 · 2 orders · gross $22.00</div>
+              <div style="font-size:14px;font-weight:800;color:var(--ink)">Total owed (70%) · <span style="color:var(--accent)">$15.40</span></div>
             </div>
             <table class="tx-table">
               <thead>
@@ -2581,24 +2585,12 @@
                   <td><b>$12.00</b><br>$8.40 / $3.60</td>
                 </tr>
                 <tr>
-                  <td><b>TX-1002</b><br><span style="font-size:11px;color:var(--muted)">Dec 3</span></td>
+                  <td><b>TX-1003</b><br><span style="font-size:11px;color:var(--muted)">Dec 2</span></td>
                   <td>alex@example.com</td>
                   <td>
                     <div class="showcell">
-                      <div class="bg-desert-echo t"></div>
-                      <div><b>Desert Echo</b><br>M. Chen</div>
-                    </div>
-                  </td>
-                  <td>Rent 48h</td>
-                  <td><b>$5.00</b><br>$3.50 / $1.50</td>
-                </tr>
-                <tr>
-                  <td><b>TX-1001</b><br><span style="font-size:11px;color:var(--muted)">Dec 2</span></td>
-                  <td>alex@example.com</td>
-                  <td>
-                    <div class="showcell">
-                      <div class="bg-acoustic-night t"></div>
-                      <div><b>Acoustic Night</b><br>D. Brooks</div>
+                      <div class="bg-concrete-dreams t"></div>
+                      <div><b>Concrete Dreams</b><br>A. Morales Films</div>
                     </div>
                   </td>
                   <td>Purchase</td>
@@ -2606,12 +2598,12 @@
                 </tr>
               </tbody>
             </table>
-            <div class="tx-note">Download the spreadsheet, then pay creators outside the site. V1: all sales final — no refunds, no refund webhook, no Library auto-revoke.</div>
+            <div class="tx-note">Export CSV includes these rows plus a summary line: Total owed for selected creator + date range = $15.40 (70% after card fees). Pay outside the site. V1: all sales final — no refunds, no refund webhook, no Library auto-revoke.</div>
           </div>
         </div>
       </div>
     </div>
-    <div class="mockcap">Your payout loop: filter the list → download the spreadsheet → pay the creator outside the site. Creators only see a look-only earnings summary — they cannot request money here.</div>
+    <div class="mockcap">Your payout loop: filter creator + date range → read Total owed (70%) → Export CSV (includes that total) → pay outside the site. Creators only see a look-only earnings summary — they cannot request money here.</div>
 
     <div class="grid g3" style="margin-top:18px">
       <div class="card">
