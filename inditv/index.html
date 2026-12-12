@@ -630,6 +630,7 @@
     font-size:12.5px;font-weight:600;color:rgba(255,255,255,.78);text-decoration:none;
   }
   .side-nav a.on{background:rgba(255,255,255,.14);color:#fff}
+  .side-nav a.legal{margin-top:14px;font-size:11.5px;opacity:.85;color:#9ed9ff}
   .side-main{padding:18px 20px;background:#fafbfe;color:var(--ink)}
   .side-main h5{color:var(--ink)!important}
   .mini-stat{
@@ -1345,7 +1346,7 @@
                 <div class="form-row"><label>IMDb link (optional)</label><div class="inp">https://imdb.com/name/nm0000101</div></div>
                 <div class="form-row"><label>Merch store (optional)</label><div class="inp">https://shop.moralesfilms.io</div></div>
               </div>
-              <div class="chk">[x] I agree to the Creator Terms &amp; Conditions</div>
+              <div class="chk">[x] I agree to the <a href="#creator" style="color:var(--accent)">Creator Terms &amp; Conditions</a> <span style="opacity:.75">(incl. payment terms · required)</span></div>
               <button class="abtn" style="margin-top:8px">Open Creator Portal ›</button>
             </div>
             <div style="text-align:center">
@@ -1378,6 +1379,7 @@
             <a href="#creator">+ Upload</a>
             <a class="on" href="#creator">Channel profile</a>
             <a href="#creator">Earnings</a>
+            <a class="legal" href="#creator">Creator Terms (payment) ›</a>
           </div>
           <div class="side-main">
             <h5>Channel profile</h5>
@@ -1439,6 +1441,7 @@
             <a class="on" href="#creator">+ Upload</a>
             <a href="#creator">Channel profile</a>
             <a href="#creator">Earnings</a>
+            <a class="legal" href="#creator">Creator Terms (payment) ›</a>
           </div>
           <div class="side-main">
             <h5>Upload &amp; Schedule</h5>
@@ -1551,7 +1554,7 @@
       <span class="lbl">The story</span>
       <p><strong>My Videos</strong> is Alex’s shelf, showing each show’s status, sales, and view count. For live shows, Alex can edit metadata (title, description, poster, captions) or hide the show from the store. If a file failed to process, they see a clear “please upload again” note. Shows that already sold cannot be deleted — only hidden from new visitors — so receipts and Library tickets stay honest.</p>
       <p>Hiding (unpublishing) a show takes it off Home, Schedule, and Search, but it is never hidden from viewers who already purchased it — they can still watch from Library. Delete only works on failed uploads that never sold.</p>
-      <p><strong>Dashboard / Earnings</strong> shows total sales, about what the creator should receive (roughly 70% after card fees), and how ratings look (views appear per video in My Videos). These numbers are look-only. There is no “Request payout,” no tax form upload, and no Venmo button inside the product. You pay creators outside the site using the sales spreadsheet from Admin.</p>
+      <p><strong>Dashboard / Earnings</strong> shows total sales, about what the creator should receive (roughly 70% after card fees), and how ratings look (views appear per video in My Videos). These numbers are look-only. There is no “Request payout,” no tax form upload, and no Venmo button inside the product. You pay creators outside the site using the sales spreadsheet from Admin. A persistent <strong>Creator Terms &amp; Conditions</strong> link (payment terms) stays in the portal so Alex can re-open what they agreed to.</p>
     </div>
 
     <div class="desk light">
@@ -1568,6 +1571,7 @@
             <a href="#creator">+ Upload</a>
             <a href="#creator">Profile</a>
             <a href="#creator">Earnings</a>
+            <a class="legal" href="#creator">Creator Terms (payment) ›</a>
           </div>
           <div class="side-main">
             <div class="toprow" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px">
@@ -1633,6 +1637,7 @@
             <a href="#creator">+ Upload</a>
             <a href="#creator">Profile</a>
             <a href="#creator">Earnings</a>
+            <a class="legal" href="#creator">Creator Terms (payment) ›</a>
           </div>
           <div class="side-main">
             <h5>Dashboard</h5>
@@ -1644,6 +1649,7 @@
             <div class="callout warm" style="padding:10px 12px;font-size:12.5px;margin:0">
               <b>Earnings are just a scoreboard.</b> Creators can look, not request money here. No W-9 form, no Venmo button inside the product. You pay them outside using the sales spreadsheet from Admin.
             </div>
+            <p class="muted" style="margin:12px 0 0;font-size:12.5px"><a href="#creator" style="color:var(--accent);font-weight:700">Creator Terms &amp; Conditions ›</a> · payment terms, revenue share, and payout rules (always available in the portal)</p>
           </div>
         </div>
       </div>
@@ -1697,7 +1703,7 @@
             <div class="form-row"><label>Email</label><div class="inp">alex@example.com</div></div>
             <div class="form-row"><label>Password (8+)</label><div class="inp">•••••••••• · Show</div></div>
             <div class="form-row"><label>Confirm password</label><div class="inp">••••••••••</div></div>
-            <div class="chk">[x] I agree to the Terms &amp; Conditions and Privacy Policy</div>
+            <div class="chk">[x] I agree to the <a href="#viewer" style="color:var(--accent)">Terms &amp; Conditions</a> and <a href="#viewer" style="color:var(--accent)">Privacy Policy</a> <span style="opacity:.7">(required)</span></div>
             <button class="abtn" style="margin-top:10px;width:100%">Create account ›</button>
             <div class="links">Already have an account? <a href="#viewer">Log in</a> · <a href="#viewer">Forgot password?</a><br>Want to publish? Sign up, then <a href="#creator">Become a Creator ›</a></div>
           </div>
@@ -2342,7 +2348,7 @@
     <p class="flow-intro">Alex’s account page — <b>email, past receipts, and links if they are also a creator or admin.</b></p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>Settings shows email, whether the account is Active, Change password, and Log out. Purchase history lists receipts (order number, show, amount) so Alex can find what they paid for.</p>
+      <p>Settings shows email, whether the account is Active, Change password, and Log out. Purchase history lists receipts (order number, show, amount) so Alex can find what they paid for. <strong>Terms &amp; Conditions</strong> and <strong>Privacy Policy</strong> stay available here anytime — not only at sign-up.</p>
       <p>Refunds and deleting the whole account are not buttons on this page in the first release — Alex emails <strong>Connect@inditv.com</strong>. Creators also see a “Creator tools” link here; you (Admin) also see “Admin desk.”</p>
     </div>
     <div class="desk">
@@ -2370,6 +2376,14 @@
                 <span class="pill" style="background:#1a1f2a;border-color:#2a3140;color:#c5ccd8">Change password</span>
                 <span class="pill" style="background:#1a1f2a;border-color:#2a3140;color:#c5ccd8">Log out</span>
               </div>
+            </div>
+          </div>
+          <div class="settings-card" style="margin-top:12px">
+            <h6>Legal</h6>
+            <p class="muted" style="margin:0 0 8px">Always available — open anytime after sign-up</p>
+            <div class="pillrow">
+              <span class="pill" style="background:#1a1f2a;border-color:#2a3140;color:var(--accent)">Terms &amp; Conditions ›</span>
+              <span class="pill" style="background:#1a1f2a;border-color:#2a3140;color:var(--accent)">Privacy Policy ›</span>
             </div>
           </div>
           <div class="settings-card" style="margin-top:12px">
