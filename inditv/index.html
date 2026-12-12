@@ -1131,7 +1131,7 @@
       <p class="gate-err" id="gate-err">That password isn’t right. Try again.</p>
       <button type="submit">Open proposal</button>
     </form>
-    <p class="gate-note">For Linda / Viralocity review only · access lasts 4 hours</p>
+    <p class="gate-note">For Linda / Viralocity review only · access lasts 2 hours</p>
   </div>
 </div>
 
@@ -2634,7 +2634,7 @@
    Unlock expires after TTL_MS (then password is required again). */
 (function(){
   var KEY='inditv_m1_gate_until';
-  var TTL_MS=4*60*60*1000; /* 4 hours */
+  var TTL_MS=2*60*60*1000; /* 2 hours */
   var EXPECT=atob('aW5kaVRWLUxpbmRh');
   function now(){return Date.now();}
   function clearGate(){try{localStorage.removeItem(KEY);}catch(e){}}
