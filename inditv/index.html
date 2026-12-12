@@ -1131,7 +1131,7 @@
       <p class="gate-err" id="gate-err">That password isn’t right. Try again.</p>
       <button type="submit">Open proposal</button>
     </form>
-    <p class="gate-note">For Linda / Viralocity review only</p>
+    <p class="gate-note">For Linda / Viralocity review only · access lasts 4 hours</p>
   </div>
 </div>
 
@@ -2630,15 +2630,26 @@
 </footer>
 
 <script>
-/* Simple client-side share gate. Not real security — only blocks casual visitors. */
+/* Simple client-side share gate. Not real security — only blocks casual visitors.
+   Unlock expires after TTL_MS (then password is required again). */
 (function(){
-  var KEY='inditv_m1_gate';
+  var KEY='inditv_m1_gate_until';
+  var TTL_MS=4*60*60*1000; /* 4 hours */
   var EXPECT=atob('aW5kaVRWLUxpbmRh');
+  function now(){return Date.now();}
+  function clearGate(){try{localStorage.removeItem(KEY);}catch(e){}}
+  function isValid(){
+    try{
+      var until=parseInt(localStorage.getItem(KEY)||'0',10);
+      if(!until||until<=now()){clearGate();return false;}
+      return true;
+    }catch(e){return false;}
+  }
   function unlock(){
-    try{sessionStorage.setItem(KEY,'1');}catch(e){}
+    try{localStorage.setItem(KEY,String(now()+TTL_MS));}catch(e){}
     document.body.classList.remove('gate-locked');
   }
-  try{if(sessionStorage.getItem(KEY)==='1'){unlock();return;}}catch(e){}
+  if(isValid()){unlock();return;}
   var form=document.getElementById('gate-form');
   var input=document.getElementById('gate-pass');
   var err=document.getElementById('gate-err');
