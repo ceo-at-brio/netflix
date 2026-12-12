@@ -717,7 +717,13 @@
   .stage-grid{
     display:grid;grid-template-columns:repeat(3,1fr);gap:8px;
   }
-  @media(max-width:720px){.stage-grid{grid-template-columns:1fr 1fr}}
+  .stage-grid.dates{
+    grid-template-columns:repeat(4,1fr);margin-bottom:8px;
+  }
+  @media(max-width:720px){
+    .stage-grid{grid-template-columns:1fr 1fr}
+    .stage-grid.dates{grid-template-columns:1fr 1fr}
+  }
   .stage-field label{
     display:block;font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
     color:var(--muted);margin-bottom:4px;
@@ -1417,12 +1423,12 @@
     <div class="story-box">
       <span class="lbl">The story</span>
       <p>Alex uploads the finished video files viewers will choose from (MP4 or MOV in H.264, up to 8 GB each, either 16:9 widescreen or 9:16 vertical). The creator uploads each playback format themselves — the platform does not convert or generate qualities automatically. When someone Watches, they pick the format they want. Alex also uploads one thumbnail/poster image (JPG or PNG, up to 5 MB; recommended 1920×1080 for widescreen or 1080×1920 for vertical, auto-fitted across cards and banners), optional captions, and fills title, category, age rating, and a description (a small paragraph — not just one sentence). No live streaming in this release.</p>
-      <p>Then Alex sets up to four <strong>release windows</strong> — timed stages for when the show can be purchased and at what price. Dates must go in order. Not every window needs an end date:</p>
+      <p>Then Alex sets up to four <strong>release windows</strong> — timed stages for when the show can be purchased and at what price. Every schedule moment uses separate <strong>Date</strong> and <strong>Time</strong> boxes (not one combined field). Windows must go in order. Not every window needs an end:</p>
       <ul class="clean" style="margin:8px 0 12px">
-        <li><strong>Pre-order</strong> (optional) — <em>Start:</em> Publish · <em>End:</em> premiere time. People pay early ($8); Watch unlocks at premiere.</li>
-        <li><strong>Premiere</strong> (required) — <em>Start:</em> Dec 4, 8 PM. <em>End:</em> automatic if Replay or Always available follows; otherwise Alex must set an end date. Purchase ($12) and/or Rent 48 hours ($5).</li>
-        <li><strong>Replay</strong> (optional) — <em>Start and end</em> both required (e.g. Dec 6–8). Purchase only ($10); no Rent.</li>
-        <li><strong>Always available</strong> (optional) — <em>Start only</em> (e.g. from Dec 9 onward). No end date — stays until unpublish. Purchase and/or Rent.</li>
+        <li><strong>Pre-order</strong> (optional) — <em>Start:</em> Publish · <em>End:</em> premiere Date + Time. People pay early ($8); Watch unlocks at premiere.</li>
+        <li><strong>Premiere</strong> (required) — <em>Start:</em> Dec 4 + 8:00 PM. <em>End:</em> automatic if Replay or Always available follows; otherwise Alex sets End Date + End Time. Purchase ($12) and/or Rent 48 hours ($5).</li>
+        <li><strong>Replay</strong> (optional) — <em>Start and end</em> both required (Date + Time each). Purchase only ($10); no Rent.</li>
+        <li><strong>Always available</strong> (optional) — <em>Start only</em> (Date + Time). No end — stays until unpublish. Purchase and/or Rent.</li>
       </ul>
       <p>Alex only fills the windows they need. Premiere is the one that must be set.</p>
       <p>Alex hits Publish. Once the video finishes processing, it goes live automatically — appearing under Coming Soon and on the Schedule right away. When premiere time arrives, prices flip and early tickets unlock for Watch — nobody has to babysit the calendar.</p>
@@ -1474,12 +1480,13 @@
                   <div class="who"><span class="num">1</span> Early-bird (pre-order)</div>
                   <span class="stage-tag on">On · optional</span>
                 </div>
-                <div class="stage-grid">
-                  <div class="stage-field"><label>Start → End</label><div class="box">Publish → premiere (Dec 4 · 8:00 PM)</div></div>
-                  <div class="stage-field"><label>Early-bird purchase price</label><div class="box">$8</div></div>
-                  <div class="stage-field"><label>What they get</label><div class="box">Own forever · Watch unlocks at premiere</div></div>
+                <div class="stage-grid dates">
+                  <div class="stage-field"><label>Start</label><div class="box">Publish (auto)</div></div>
+                  <div class="stage-field"><label>End Date</label><div class="box">Dec 4, 2026</div></div>
+                  <div class="stage-field"><label>End Time</label><div class="box">8:00 PM</div></div>
+                  <div class="stage-field"><label>Early-bird price</label><div class="box">$8</div></div>
                 </div>
-                <p class="stage-note">Needs an end (premiere time). People can pay early; watching stays locked until then.</p>
+                <p class="stage-note">End Date + End Time = premiere start (separate boxes). People can pay early; watching stays locked until then. Own forever.</p>
               </div>
 
               <div class="stage req">
@@ -1487,12 +1494,17 @@
                   <div class="who"><span class="num">2</span> Premiere night</div>
                   <span class="stage-tag need">Required</span>
                 </div>
+                <div class="stage-grid dates">
+                  <div class="stage-field"><label>Start Date</label><div class="box">Dec 4, 2026</div></div>
+                  <div class="stage-field"><label>Start Time</label><div class="box">8:00 PM</div></div>
+                  <div class="stage-field"><label>End Date</label><div class="box">Auto → Replay</div></div>
+                  <div class="stage-field"><label>End Time</label><div class="box">—</div></div>
+                </div>
                 <div class="stage-grid">
-                  <div class="stage-field"><label>Start → End</label><div class="box">Dec 4 · 8:00 PM → Auto (Replay Dec 6)</div></div>
                   <div class="stage-field"><label>Purchase</label><div class="box">$12</div></div>
                   <div class="stage-field"><label>Rent 48 hours</label><div class="box">$5</div></div>
                 </div>
-                <p class="stage-note">Needs a start. End is automatic if Replay or Always available follows; otherwise set an end date. Viewers can Purchase or Rent once start arrives.</p>
+                <p class="stage-note">Start Date + Start Time required (separate boxes). End is automatic if Replay or Always available follows; otherwise set End Date + End Time. Viewers can Purchase or Rent once start arrives.</p>
               </div>
 
               <div class="stage opt">
@@ -1500,12 +1512,17 @@
                   <div class="who"><span class="num">3</span> Replay window</div>
                   <span class="stage-tag on">On · optional</span>
                 </div>
+                <div class="stage-grid dates">
+                  <div class="stage-field"><label>Start Date</label><div class="box">Dec 6, 2026</div></div>
+                  <div class="stage-field"><label>Start Time</label><div class="box">12:00 AM</div></div>
+                  <div class="stage-field"><label>End Date</label><div class="box">Dec 8, 2026</div></div>
+                  <div class="stage-field"><label>End Time</label><div class="box">11:59 PM</div></div>
+                </div>
                 <div class="stage-grid">
-                  <div class="stage-field"><label>Start → End</label><div class="box">Dec 6 – Dec 8</div></div>
                   <div class="stage-field"><label>Purchase</label><div class="box">$10</div></div>
                   <div class="stage-field"><label>Rent</label><div class="box">Not offered</div></div>
                 </div>
-                <p class="stage-note">Needs both start and end. Purchase only — no rent in this window.</p>
+                <p class="stage-note">Needs start and end — each as Date + Time. Purchase only — no rent in this window.</p>
               </div>
 
               <div class="stage opt">
@@ -1513,12 +1530,17 @@
                   <div class="who"><span class="num">4</span> Always available later</div>
                   <span class="stage-tag on">On · optional</span>
                 </div>
+                <div class="stage-grid dates">
+                  <div class="stage-field"><label>Start Date</label><div class="box">Dec 9, 2026</div></div>
+                  <div class="stage-field"><label>Start Time</label><div class="box">12:00 AM</div></div>
+                  <div class="stage-field"><label>End Date</label><div class="box">None</div></div>
+                  <div class="stage-field"><label>End Time</label><div class="box">—</div></div>
+                </div>
                 <div class="stage-grid">
-                  <div class="stage-field"><label>Start (no end date)</label><div class="box">From Dec 9 onward</div></div>
                   <div class="stage-field"><label>Purchase</label><div class="box">$12</div></div>
                   <div class="stage-field"><label>Rent 48 hours</label><div class="box">$5</div></div>
                 </div>
-                <p class="stage-note">Start only — no end date. Stays on the shelf until unpublish, like a normal store listing.</p>
+                <p class="stage-note">Start Date + Start Time only — no end. Stays on the shelf until unpublish, like a normal store listing.</p>
               </div>
             </div>
 
@@ -1529,23 +1551,23 @@
         </div>
       </div>
     </div>
-    <div class="mockcap">Four cards in time order — pre-order → premiere → replay → always available. Premiere is required; the others can be left off. Premiere needs an end unless Replay or Always available follows. Always available has start only.</div>
+    <div class="mockcap">Four cards in time order — pre-order → premiere → replay → always available. Every schedule moment uses separate Date and Time boxes. Premiere is required; the others can be left off. Premiere needs an end unless Replay or Always available follows. Always available has start only.</div>
 
     <div class="tablewrap" style="margin-top:18px">
       <table>
         <thead>
-          <tr><th>#</th><th>Window</th><th>Must use?</th><th>Dates</th><th>What viewers see</th></tr>
+          <tr><th>#</th><th>Window</th><th>Must use?</th><th>Date + Time fields</th><th>What viewers see</th></tr>
         </thead>
         <tbody>
-          <tr><td class="num">1</td><td><b>Early-bird (Pre-order)</b></td><td>Optional</td><td>Start + end (Publish → premiere)</td><td>“Pre-order for $X” · Own forever, Watch locked until premiere</td></tr>
-          <tr><td class="num">2</td><td><b>Premiere night</b></td><td>Required</td><td>Start required; end auto if Replay or Always available follows — otherwise set an end</td><td>Purchase and/or Rent 48h</td></tr>
-          <tr><td class="num">3</td><td><b>Replay window</b></td><td>Optional (once)</td><td>Start + end both required</td><td>Purchase only</td></tr>
-          <tr><td class="num">4</td><td><b>Always available later</b></td><td>Optional (once)</td><td>Start only — no end date</td><td>Purchase and/or Rent 48h</td></tr>
+          <tr><td class="num">1</td><td><b>Early-bird (Pre-order)</b></td><td>Optional</td><td>Start = Publish; End Date + End Time (= premiere)</td><td>“Pre-order for $X” · Own forever, Watch locked until premiere</td></tr>
+          <tr><td class="num">2</td><td><b>Premiere night</b></td><td>Required</td><td>Start Date + Start Time; End Date + End Time auto if next window follows — else set both</td><td>Purchase and/or Rent 48h</td></tr>
+          <tr><td class="num">3</td><td><b>Replay window</b></td><td>Optional (once)</td><td>Start Date + Start Time and End Date + End Time</td><td>Purchase only</td></tr>
+          <tr><td class="num">4</td><td><b>Always available later</b></td><td>Optional (once)</td><td>Start Date + Start Time only — no end</td><td>Purchase and/or Rent 48h</td></tr>
         </tbody>
       </table>
     </div>
     <div class="callout warn" style="margin-top:14px">
-      <b>Said simply:</b> One uploaded video = one show. Windows must go in increasing date order. Pre-order and Replay need an end date. Premiere needs a start; its end is automatic if Replay or Always available follows — otherwise set an end date. Always available needs a start only — no end. Merch is just a forever link on the channel page. Prices can be $1–$500 (we suggest at least about $2 so card fees do not eat the sale). Purchase = keep forever. Rent = exactly 48 hours from when they paid.
+      <b>Said simply:</b> One uploaded video = one show. Schedule uses separate Date and Time boxes (never one combined field). Windows must go in increasing order. Pre-order and Replay need an end (date + time). Premiere needs a start (date + time); its end is automatic if Replay or Always available follows — otherwise set end date + time. Always available needs a start only — no end. Merch is just a forever link on the channel page. Prices can be $1–$500 (we suggest at least about $2 so card fees do not eat the sale). Purchase = keep forever. Rent = exactly 48 hours from when they paid.
     </div>
 
     <h3>3 — My Videos · Dashboard · Earnings</h3>
