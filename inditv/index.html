@@ -1323,7 +1323,7 @@
     <p class="flow-intro">One short form. <b>Approved the moment they hit submit.</b></p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>Alex chooses a channel name (A. Morales Films), ticks what they make (Movies), optionally pastes IMDb and merch links, uploads a profile photo, agrees to Creator Terms, and hits Open Creator Portal. Two people cannot pick the same channel name.</p>
+      <p>Alex chooses a channel name (A. Morales Films), optionally pastes IMDb and merch links, uploads a profile photo, agrees to Creator Terms, and hits Open Creator Portal. Two people cannot pick the same channel name. Category is not picked here — Alex chooses it per video on Upload.</p>
       <p>To see how the channel looks to the world, Alex just opens the normal public website.</p>
     </div>
     <div class="desk light">
@@ -1341,7 +1341,6 @@
                 <div class="form-row"><label>Channel name *</label><div class="inp">A. Morales Films</div></div>
                 <div class="form-row"><label>Email</label><div class="inp" style="color:var(--muted)">alex@moralesfilms.io (from account)</div></div>
               </div>
-              <div class="chk">What you make * · <b>[x] Movies</b> · Music · Sports · Micro dramas</div>
               <div class="grid g2" style="margin-top:8px">
                 <div class="form-row"><label>IMDb link (optional)</label><div class="inp">https://imdb.com/name/nm0000101</div></div>
                 <div class="form-row"><label>Merch store (optional)</label><div class="inp">https://shop.moralesfilms.io</div></div>
@@ -1357,13 +1356,13 @@
         </div>
       </div>
     </div>
-    <div class="mockcap">Two creators cannot pick the same channel name. To see their public page, creators just open the normal website — there is no special “preview” mode.</div>
+    <div class="mockcap">Two creators cannot pick the same channel name. No “what you make” on this form — category is chosen per video on Upload. To see their public page, creators just open the normal website — there is no special “preview” mode.</div>
 
     <h3 style="margin-top:28px">1b — Channel profile</h3>
     <p class="flow-intro">After setup, Alex can update how the public channel looks — <b>name, bio, photos, and outbound links.</b></p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>From the Creator Portal, Alex opens <strong>Channel profile</strong> to update their bio (a short paragraph — more than one sentence), profile picture, banner photo, and IMDb / merch links. The channel name is set once at sign-up and cannot be edited later. Saving updates the public channel page and every show page right away; a link left blank simply hides its button.</p>
+      <p>From the Creator Portal, Alex opens <strong>Channel profile</strong> to update their bio (a short paragraph — more than one sentence), profile picture, banner photo, and IMDb / merch links. No category or genre on the profile — those are set per video on Upload. The channel name is set once at sign-up and cannot be edited later. Saving updates the public channel page and every show page right away; a link left blank simply hides its button.</p>
     </div>
     <div class="desk light">
       <div class="desk-chrome">
@@ -1383,7 +1382,7 @@
           </div>
           <div class="side-main">
             <h5>Channel profile</h5>
-            <div class="sub" style="color:var(--muted)!important">What viewers see on your public channel</div>
+            <div class="sub" style="color:var(--muted)!important">What viewers see on your public channel · category is per video, not here</div>
             <div class="up-file" style="margin-top:10px">
               <div class="bg-concrete-dreams thumb"></div>
               <div>
@@ -1416,7 +1415,7 @@
     <p class="flow-intro">Publish once. <b>After that, the calendar moves prices and shelves by itself.</b> At most four release windows — Pre-order, Premiere, Replay, and Always available — never more.</p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>Alex uploads the finished video files viewers will choose from (MP4 or MOV in H.264, up to 8 GB each, either 16:9 widescreen or 9:16 vertical). The creator uploads each playback format themselves — the platform does not convert or generate qualities automatically. When someone Watches, they pick the format they want. Alex also uploads one thumbnail/poster image (JPG or PNG, up to 5 MB; recommended 1920×1080 for widescreen or 1080×1920 for vertical, auto-fitted across cards and banners), optional captions, and fills title, category, age rating, and a description (a small paragraph — not just one sentence). No live streaming in this release.</p>
+      <p>Alex uploads the finished video files viewers will choose from (MP4 or MOV in H.264, up to 8 GB each, either 16:9 widescreen or 9:16 vertical). The creator uploads each playback format themselves — the platform does not convert or generate qualities automatically. When someone Watches, they pick the format they want. Alex also uploads one thumbnail/poster image (JPG or PNG, up to 5 MB; recommended 1920×1080 for widescreen or 1080×1920 for vertical, auto-fitted across cards and banners), optional captions, and fills title, <strong>category</strong> (Movies / Music / Sports / Micro dramas), age rating, and a description (a small paragraph — not just one sentence). If category is Movies, Alex also picks a <strong>genre</strong>: Comedy, Drama, Horror, or Romance. Music, Sports, and Micro dramas have no sub-genres in V1. No live streaming in this release.</p>
       <p>Then Alex sets up to four <strong>release windows</strong> — timed stages for when the show can be purchased and at what price. Dates must go in order. Not every window needs an end date:</p>
       <ul class="clean" style="margin:8px 0 12px">
         <li><strong>Pre-order</strong> (optional) — <em>Start:</em> Publish · <em>End:</em> premiere time. People pay early ($8); Watch unlocks at premiere.</li>
@@ -1463,7 +1462,19 @@
               </div>
             </div>
 
-            <div class="form-row" style="margin-top:10px">
+            <div class="grid g2" style="margin-top:10px">
+              <div class="form-row"><label>Title *</label><div class="inp">Midnight Ring</div></div>
+              <div class="form-row"><label>Age rating *</label><div class="inp">PG-13 ▾</div></div>
+            </div>
+            <div class="form-row">
+              <label>Category * · per video (not on profile)</label>
+              <div class="chk" style="margin:0"><b>[x] Movies</b> · Music · Sports · Micro dramas</div>
+            </div>
+            <div class="form-row">
+              <label>Genre * · Movies only</label>
+              <div class="chk" style="margin:0">Comedy · <b>[x] Drama</b> · Horror · Romance <span style="opacity:.7">· Music / Sports / Micro dramas: no genre in V1</span></div>
+            </div>
+            <div class="form-row">
               <label>Description (small paragraph)</label>
               <div class="inp">An underground boxer returns for one final bout in East LA to save his late coach’s gym. Shot on location with a lean cast, it mixes sweaty fight nights with family loyalty — and a last chance to make things right.</div>
             </div>
@@ -1529,7 +1540,7 @@
         </div>
       </div>
     </div>
-    <div class="mockcap">Four cards in time order — pre-order → premiere → replay → always available. Premiere is required; the others can be left off. Premiere needs an end unless Replay or Always available follows. Always available has start only.</div>
+    <div class="mockcap">Category (+ Movies genre) is chosen here per video — not on Become a Creator or Channel profile. Four cards in time order — pre-order → premiere → replay → always available. Premiere is required; the others can be left off. Premiere needs an end unless Replay or Always available follows. Always available has start only.</div>
 
     <div class="tablewrap" style="margin-top:18px">
       <table>
@@ -1545,7 +1556,7 @@
       </table>
     </div>
     <div class="callout warn" style="margin-top:14px">
-      <b>Said simply:</b> One uploaded video = one show. Windows must go in increasing date order. Pre-order and Replay need an end date. Premiere needs a start; its end is automatic if Replay or Always available follows — otherwise set an end date. Always available needs a start only — no end. Merch is just a forever link on the channel page. Prices can be $1–$500 (we suggest at least about $2 so card fees do not eat the sale). Purchase = keep forever. Rent = exactly 48 hours from when they paid.
+      <b>Said simply:</b> One uploaded video = one show. Category is picked on Upload (Movies may also pick Comedy / Drama / Horror / Romance). Windows must go in increasing date order. Pre-order and Replay need an end date. Premiere needs a start; its end is automatic if Replay or Always available follows — otherwise set an end date. Always available needs a start only — no end. Merch is just a forever link on the channel page. Prices can be $1–$500 (we suggest at least about $2 so card fees do not eat the sale). Purchase = keep forever. Rent = exactly 48 hours from when they paid.
     </div>
 
     <h3>3 — My Videos · Dashboard · Earnings</h3>
@@ -1585,7 +1596,7 @@
               <div class="bg-midnight-ring thumb"></div>
               <div>
                 <b><span class="st-pill pub">Published</span>Midnight Ring</b>
-                <div class="meta">Movies · 16:9 · Premiere · Rent $5 / Purchase $12 · 5 sales · 4 views · Dec 4, 8:00 PM</div>
+                <div class="meta">Movies · Drama · 16:9 · Premiere · Rent $5 / Purchase $12 · 5 sales · 4 views · Dec 4, 8:00 PM</div>
               </div>
               <div class="acts"><span>Edit</span><span>Unpublish</span></div>
             </div>
@@ -2137,7 +2148,7 @@
               <div class="show-grid">
                 <div class="bg-midnight-ring show-poster"></div>
                 <div>
-                  <div class="show-meta-top">Movies · Premiere · 1h 42m · PG-13 · 16:9</div>
+                  <div class="show-meta-top">Movies · Drama · Premiere · 1h 42m · PG-13 · 16:9</div>
                   <div class="show-title">Midnight Ring</div>
                   <div class="sub" style="margin-bottom:8px">Scheduled · Today · Dec 4 · 8:00 PM (local)</div>
                   <p style="font-size:13px;color:#b7c0ce;margin:0 0 4px;line-height:1.45">An underground boxer returns for one final bout in East LA to save his late coach’s gym. Shot on location with a lean cast, it mixes sweaty fight nights with family loyalty — and a last chance to make things right.</p>
