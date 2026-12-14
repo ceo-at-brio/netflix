@@ -1323,7 +1323,7 @@
     <p class="flow-intro">One short form. <b>Approved the moment they hit submit.</b></p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>Alex chooses a channel name (A. Morales Films), optionally pastes IMDb and merch links, uploads a profile photo, agrees to Creator Terms, and hits Open Creator Portal. Two people cannot pick the same channel name. Category is not picked here — Alex chooses it per video on Upload.</p>
+      <p>Alex chooses a channel name (A. Morales Films), optionally pastes IMDb and merch links, uploads a profile photo, agrees to Creator Terms, and hits Open Creator Portal. Two people cannot pick the same channel name — uniqueness is checked here and again if they rename later. Category is not picked here — Alex chooses it per video on Upload.</p>
       <p>A soft nudge points Alex to an external Google Form for W-9 / banking. The portal still opens right away — nothing is blocked. <strong>Payouts start once W-9 / banking is completed.</strong> When Alex submits the form, you get the email / response. indiTV does not store tax or bank details in V1.</p>
       <p>To see how the channel looks to the world, Alex just opens the normal public website.</p>
     </div>
@@ -1367,7 +1367,7 @@
     <p class="flow-intro">After setup, Alex can update how the public channel looks — <b>name, bio, photos, and outbound links.</b></p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>From the Creator Portal, Alex opens <strong>Channel profile</strong> to update their bio (a short paragraph — more than one sentence), profile picture, banner photo, and IMDb / merch links. No category or genre on the profile — those are set per video on Upload. The channel name is set once at sign-up and cannot be edited later. Saving updates the public channel page and every show page right away; a link left blank simply hides its button.</p>
+      <p>From the Creator Portal, Alex opens <strong>Channel profile</strong> to update their <strong>channel name</strong> (display name — must stay unique), bio (a short paragraph — more than one sentence), profile picture, banner photo, and IMDb / merch links. No category or genre on the profile — those are set per video on Upload. The public link stays stable (e.g. <em>inditv.com/c/morales-films</em>) even after a rename, so old shares still work. Saving updates the public channel page and every show page right away; a link left blank simply hides its button.</p>
     </div>
     <div class="desk light">
       <div class="desk-chrome">
@@ -1399,9 +1399,10 @@
               </div>
             </div>
             <div class="grid g2">
-              <div class="form-row"><label>Channel name *</label><div class="inp">A. Morales Films</div></div>
+              <div class="form-row"><label>Channel name * · editable</label><div class="inp">A. Morales Films</div></div>
               <div class="form-row"><label>Profile picture</label><div class="inp">creator-avatar.jpg · Change</div></div>
             </div>
+            <p class="muted" style="margin:0 0 10px;font-size:12px">Must be unique. Public URL stays <b>inditv.com/c/morales-films</b> after rename (display name only).</p>
             <div class="form-row"><label>Bio (short paragraph)</label><div class="inp">Independent narrative filmmaker based in Los Angeles. Grounded action dramas and gritty sports stories. His work has screened at regional festivals, and he collaborates with local crews across Southern California.</div></div>
             <div class="grid g2">
               <div class="form-row"><label>IMDb link (optional)</label><div class="inp">https://imdb.com/name/nm0000101</div></div>
@@ -1414,7 +1415,7 @@
         </div>
       </div>
     </div>
-    <div class="mockcap">Blank IMDb or Merch fields hide those buttons on the public page. Changes show up on the channel and on every show page that lists this creator.</div>
+    <div class="mockcap">Channel display name can be renamed later (unique). The public slug does not change, so old links still work. Blank IMDb or Merch fields hide those buttons. Changes show up on the channel and on every show page that lists this creator.</div>
 
     <h3>2 — Upload &amp; set the dates</h3>
     <p class="flow-intro">Publish once. <b>After that, the calendar moves prices and shelves by itself.</b> At most four release windows — Pre-order, Premiere, Replay, and Always available — never more.</p>
