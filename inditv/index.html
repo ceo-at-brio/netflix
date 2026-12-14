@@ -1770,7 +1770,7 @@
           <a class="on" href="#viewer">Home</a>
           <a href="#viewer">Schedule</a>
           <a href="#viewer">Library</a>
-          <div class="search">Search title / creator</div>
+          <div class="search">Search title / creator / genre…</div>
           <a href="#viewer">Settings</a>
         </div>
         <div class="desk-main">
@@ -1861,17 +1861,18 @@
     </div>
 
     <h3>2b — Search</h3>
-    <p class="flow-intro">Type a title, creator, or category — <b>results appear as you type.</b></p>
+    <p class="flow-intro">Find shows by <b>Price, Title, Creator, and Genre</b> — type and filter; results update as you go.</p>
     <div class="story-box">
       <span class="lbl">The story</span>
-      <p>Alex types “moral” into search. After two letters, results appear as they type: first matching <strong>creator pages</strong> (A. Morales Films), then matching <strong>shows</strong>. It looks at title, creator name, and category.</p>
-      <p>Only live shows and open creators appear. Hidden shows and locked creators stay invisible. The clear (×) button sends Alex back to whatever page they were on. If nothing matches, they see a calm “try another word” message — never a blank broken page.</p>
+      <p>From Home, Alex opens Search. The box matches <strong>Title</strong> and <strong>Creator</strong> as they type (after two letters). Above the results, filters narrow by <strong>Price</strong> (All · Under $5 · $5–$10 · $10+) and <strong>Genre</strong> (All · Comedy · Drama · Horror · Romance — Movies genres in V1). Alex can use typing, filters, or both.</p>
+      <p>Example: Alex types “moral,” sets Genre to Drama and Price to $5–$10. First come matching <strong>creator pages</strong> (A. Morales Films), then matching <strong>shows</strong> that also pass the filters.</p>
+      <p>Only live shows and open creators appear. Hidden shows and locked creators stay invisible. The clear (×) button sends Alex back to whatever page they were on. If nothing matches, they see a calm “try another word or clear a filter” message — never a blank broken page.</p>
     </div>
 
     <div class="desk">
       <div class="desk-chrome">
         <div class="desk-dots"><i></i><i></i><i></i></div>
-        <div class="desk-url">inditv.com/?q=moral</div>
+        <div class="desk-url">inditv.com/?q=moral&amp;genre=drama&amp;price=5-10</div>
       </div>
       <div class="desk-frame">
         <div class="desk-navrow">
@@ -1883,33 +1884,30 @@
           <a href="#viewer">Settings</a>
         </div>
         <div class="desk-main pad">
-          <h5>Results for “moral”</h5>
-          <div class="sub">Live after 2+ letters · Clear × returns to previous tab</div>
+          <h5>Search · Title · Creator · Price · Genre</h5>
+          <div class="sub">Type title or creator · filter by price &amp; genre · Clear × returns to previous tab</div>
+          <div class="app-pills" style="margin:10px 0 6px"><b class="tvg-lbl" style="color:#8b93a7">Price</b><span>All prices</span><span class="on">$5 – $10</span><span>$10+</span><span>Under $5</span></div>
+          <div class="app-pills" style="margin:0 0 12px"><b class="tvg-lbl" style="color:#8b93a7">Genre</b><span>All</span><span>Comedy</span><span class="on">Drama</span><span>Horror</span><span>Romance</span></div>
           <div class="rail-lbl" style="margin-top:4px"><span>Channels (1)</span></div>
           <div class="search-channel">
             <img src="mockup-assets/creator-avatar.jpg" alt="">
             <div><b>A. Morales Films</b><span>3 published shows ›</span></div>
           </div>
-          <div class="rail-lbl"><span>Shows (3) — published only</span></div>
+          <div class="rail-lbl"><span>Shows (2) — match “moral” · Drama · $5–$10</span></div>
           <div class="search-hit">
             <div class="bg-midnight-ring thumb"></div>
-            <div><b>Midnight Ring</b><div class="who">Movies · A. Morales · PG-13</div></div>
+            <div><b>Midnight Ring</b><div class="who">Movies · Drama · A. Morales · PG-13</div></div>
             <span class="badge">Rent $5 · Purchase $12</span>
           </div>
           <div class="search-hit">
-            <div class="bg-city-lines thumb"></div>
-            <div><b>Harbor Run</b><div class="who">Movies · A. Morales · PG-13</div></div>
-            <span class="badge pre">Presale · $10</span>
-          </div>
-          <div class="search-hit">
             <div class="bg-concrete-dreams thumb"></div>
-            <div><b>Concrete Dreams</b><div class="who">Movies · A. Morales · R</div></div>
-            <span class="badge rent">Rented · 36h</span>
+            <div><b>Concrete Dreams</b><div class="who">Movies · Drama · A. Morales · R</div></div>
+            <span class="badge">Purchase $10</span>
           </div>
         </div>
       </div>
     </div>
-    <div class="mockcap">If nothing matches, Alex sees a calm message like: “No shows or creators matched ‘xyz’. Try another word.”</div>
+    <div class="mockcap">Home Search covers Price, Title, Creator, and Genre. Schedule keeps its own Price filter for the TV guide. Empty result: “No shows or creators matched. Try another word or clear a filter.”</div>
 
     <h3>3 — Schedule (the TV Guide)</h3>
     <p class="flow-intro">A linear TV guide — <b>categories down the side, shows left to right.</b> One tap turns any day into a list.</p>
